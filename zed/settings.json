@@ -32,24 +32,15 @@
   "agent_servers": {
     "claude-acp": {
       "default_config_options": {
-        "mode": "auto",
-        "effort": "xhigh",
-        "model": "opus[1m]"
+        "model": "default"
       },
-      "type": "registry",
+      "type": "registry"
     },
     "codex-acp": {
       "default_config_options": {
-        "reasoning_effort": "medium",
+        "reasoning_effort": "xhigh",
         "fast-mode": true,
-        "model": "gpt-5.6-sol",
-      },
-      "type": "registry",
-    },
-    "cursor": {
-      "default_config_options": {
-        "mode": "agent",
-        "model": "composer-2.5[fast=true]",
+        "model": "gpt-6.3-astra",
       },
       "type": "registry",
     },
@@ -69,11 +60,13 @@
   "icon_theme": {
     "mode": "dark",
     "light": "Catppuccin Mocha",
-    "dark": "Catppuccin Mocha",
+    "dark": "Catppuccin Macchiato",
   },
   "agent": {
+    "threads_sidebar": {
+      "position": "left"
+    },
     "flexible": true,
-    "sidebar_side": "left",
     "dock": "right",
     "tool_permissions": {
       "tools": {
@@ -102,7 +95,7 @@
   "theme": {
     "mode": "dark",
     "light": "Catppuccin Latte - No Italics",
-    "dark": "Gruvbox Dark",
+    "dark": "Dracula",
   },
   "bottom_dock_layout": "full",
   "use_system_window_tabs": true,
@@ -121,6 +114,7 @@
     // Customizations
     "**/.next",
     "**/.turbo",
+    "**/.yarn",
     "**/node_modules",
     "**/*.{xcodeproj,xcworkspace}",
   ],
