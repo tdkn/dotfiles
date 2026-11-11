@@ -1,0 +1,7 @@
+interface:
+  display_name: "Read Reference Images"
+  short_description: "Retrieve and inspect reference images via authenticated APIs first"
+  default_prompt: "Use $read-reference-images to retrieve and inspect the reference images this task needs."
+
+policy:
+  allow_implicit_invocation: true
