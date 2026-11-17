@@ -46,6 +46,7 @@
     },
   },
   "terminal": {
+    "font_family": "SauceCodePro Nerd Font Propo",
     "blinking": "on",
     "toolbar": {
       "breadcrumbs": false,
@@ -95,7 +96,7 @@
   "theme": {
     "mode": "dark",
     "light": "Catppuccin Latte - No Italics",
-    "dark": "Dracula",
+    "dark": "Ayu Mirage",
   },
   "bottom_dock_layout": "full",
   "use_system_window_tabs": true,
@@ -140,5 +141,6 @@
   },
   "file_types": {
     "Starlark": ["**/rules/*.rules"],
+    "HTML": ["*.svg"]
   },
 }
