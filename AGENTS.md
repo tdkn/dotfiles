@@ -119,6 +119,8 @@ immediately and show up as unstaged changes in this repository.
 - Skills that ship with a CLI are installed by that CLI, not apm:
   `but skill install --global` for GitButler and `yaak agent install` for Yaak.
   Do not add them to `apm/apm.yml`; see `docs/agent-skills.md`.
+- `agents/skills/t3-workflows/` copies an upstream skill. Do not edit it;
+  after updating T3 Code, refresh it as `docs/agent-skills.md` describes.
 - Skills under `.agents/skills/` are scoped to this repository and are not
   distributed globally.
 

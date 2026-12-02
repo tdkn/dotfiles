@@ -86,6 +86,23 @@ Do not add `use-yaak` to `apm/apm.yml`. apm would track the same files,
 and the next `yaak agent install` would make `apm install -g --frozen`
 fail with `no trustworthy local deployment baseline`.
 
+## T3 Code workflows skill
+
+`agents/skills/t3-workflows/` is an unmodified copy of the upstream
+[`t3-workflows`](https://github.com/pingdotgg/t3code/tree/main/skills/t3-workflows)
+skill, kept with the upstream `LICENSE` that its MIT license requires. It is
+copied rather than installed with apm, because apm stalls while resolving the
+large t3code repository. Nothing updates the copy, so after updating T3 Code,
+replace it with the version for the installed release and review the diff.
+Do not edit the copy, because the next update overwrites it.
+
+```sh
+v=$(t3 --version | awk '{print $2}')
+gh api -H 'Accept: application/vnd.github.raw' \
+  "repos/pingdotgg/t3code/contents/skills/t3-workflows/SKILL.md?ref=$v" \
+  > ~/.dotfiles/agents/skills/t3-workflows/SKILL.md
+```
+
 ## Migrating a symlinked `~/.apm`
 
 If `~/.apm` is still a symlink to `apm/`, replace it with a regular directory
