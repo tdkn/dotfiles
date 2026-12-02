@@ -33,6 +33,8 @@ Key areas:
 - `apm/`: the Agent Package Manager manifest and lockfile for third-party
   skills. mise copies both files into `~/.apm`, which must stay a regular
   directory because apm refuses a symlinked `~/.apm`.
+- `t3/workflows/`: T3 Code workflows, their helpers, and settings examples.
+  mise copies the `.ts` files into `~/.t3/workflows/`.
 
 There is no application build, package manifest, database, or test suite in
 this repository.
@@ -87,6 +89,8 @@ and login shell state.
 - When changing assistant instructions, keep each tool-specific file internally
   consistent. Do not copy private local paths, secrets, tokens, hostnames, cache
   paths, or session logs into committed files.
+- Before changing, deploying, renaming, or removing a T3 Code workflow, read
+  `docs/t3-code-workflows.md` and follow its operating rules.
 
 ## Agent Skills
 
