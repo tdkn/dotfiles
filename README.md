@@ -55,6 +55,7 @@ mise doctor
 - [Tailscale](docs/tailscale.md): setup and connectivity between Macs.
 - [Agent skills](docs/agent-skills.md): local and third-party agent skills.
 - [Git](docs/git.md): shared Git configuration, commit signing, and secret scanning.
+- [T3 Code workflows](docs/t3-code-workflows.md): workflow layout, deployment, and operating rules.
 
 ## License
 

@@ -22,6 +22,9 @@
 "~/.config/nvim" = "~/.dotfiles/nvim"
 "~/.config/zed/settings.json" = "~/.dotfiles/zed/settings.json"
 "~/.gitconfig/dotfiles" = { block = "[include]\n\tpath = ~/.dotfiles/git/config\n" }
+# T3 Code reloads on changes inside its folder, and lib/config.ts finds config/
+# next to the deployed copy, so these must be copies rather than links.
+"~/.t3/workflows/**/*.ts" = { source = "~/.dotfiles/t3/workflows/**/*.ts", mode = "copy" }
 "~/.zprofile" = "~/.dotfiles/zsh/profile.zsh"
 "~/.zshrc" = "~/.dotfiles/zsh/zshrc"
 "~/.t3/userdata/settings.json" = "~/.dotfiles/t3/settings.json"
