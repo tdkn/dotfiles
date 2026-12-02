@@ -4,7 +4,8 @@
 files into `~/.t3/workflows/`, where T3 Code loads them. Enable
 **Settings → Labs → Workflows** first. The server uses `bun` to read settings
 files. For the workflow API, see the
-[`t3-workflows` skill](https://github.com/pingdotgg/t3code/blob/main/skills/t3-workflows/SKILL.md).
+[`t3-workflows` skill](../agents/skills/t3-workflows/SKILL.md), copied from
+the installed T3 Code release.
 
 ## Layout
 
