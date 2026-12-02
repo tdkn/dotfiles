@@ -25,6 +25,7 @@
 "brew-cask:setapp" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:sf-symbols" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:spotify" = { os = "macos", env = "macos-arm64" }
+"brew-cask:t3-code" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:tailscale-app" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:xcodes-app" = { os = "macos", env = "macos-arm64" }
 "brew-cask:yaak" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
