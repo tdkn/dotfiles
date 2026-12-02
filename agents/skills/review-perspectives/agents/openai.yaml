@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Perspectives"
+  short_description: "Derive review perspectives from what a change does"
+  default_prompt: "Use $review-perspectives to derive the review perspectives for this change, then review it against them."
