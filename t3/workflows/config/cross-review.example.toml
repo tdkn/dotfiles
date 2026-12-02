@@ -1,0 +1,79 @@
+# Settings for cross-review.ts.
+# Copy this file to ~/.t3/workflows/config/cross-review.toml and fill it in.
+#
+# Every `interval`, cross-review-dispatcher searches GitHub for open pull
+# requests that directly request a review from `reviewer`. Each request starts
+# one cross-review run, so a request made again after a review starts another.
+# Drafts and bots are skipped, and a pull request from a fork stops so that you
+# can check its code first. The run checks out the pinned head in a detached
+# worktree of the local clone. Codex reviews the change first, then Claude
+# checks that review and writes the final one, which the run leaves on GitHub
+# as a pending review for you to edit and submit. When `reviewer` has reviewed
+# the pull request before, both also check whether that review was addressed.
+# Results appear in Open workflows, and the review threads appear in the
+# repository's project. macOS shows a notification from `osascript` when a run
+# completes or stops; if none appears, check System Settings → Notifications.
+# A paused run shows under Needs you instead.
+#
+# To review a pull request by hand, such as one from a fork, start a run with
+# a new key:
+#   t3 workflow start cross-review --key "manual/$(date +%s)" \
+#     --input '{"prUrl": "https://github.com/<owner>/<repo>/pull/<number>"}'
+#
+# Requirements: sign in to both providers, and to `gh` as `reviewer`, whose
+# account holds the pending review. Clone each repository with `ghq get` and
+# register its folder as a T3 project. Until then, its runs pause, retry after
+# 5, 20, and 80 minutes, and then wait under Needs you for you to resume them.
+# A run stops if you already have a pending review on its pull request, and
+# pauses when posting if one appears while it runs. A setup script in the T3
+# project runs on the pull request's code before the agents start, and the
+# agents may run that code too. Worktrees live in
+# ~/.t3/workflow-worktrees/cross-review/ and are removed when a run ends. If
+# that cleanup fails, remove the worktree with
+# `git worktree remove --force <path>`.
+
+reviewer = "your-login"
+# Each owner is watched for review requests made after the dispatcher's first
+# run with that owner.
+owners = ["example-org"]
+# How often the dispatcher searches, at least "1 minute" and "1 hour" if unset.
+# It is read when the workflow loads, so restart T3 Code after changing it.
+interval = "1 hour"
+
+# `options` sets provider options, with values as in T3 Code's model picker.
+# The values depend on the model; the lists below are for current models.
+# An option left out takes the model's default.
+[models.codex]
+instanceId = "codex"
+model = "<Codex model slug>"
+# reasoningEffort: "low", "medium", "high", "xhigh", "max", or "ultra"
+options = { reasoningEffort = "high" }
+
+[models.claude]
+instanceId = "claudeAgent"
+model = "<Claude model slug>"
+# effort: "low", "medium", "high", "xhigh", "max", "ultracode", or
+#   "ultrathink". "ultracode" also orchestrates multi-agent workflows.
+# fastMode: true or false
+options = { effort = "high" }
+
+# What each agent checks. The workflow adds the pull request, the pinned
+# commits, read-only instructions, and the output format. Claude also gets
+# Codex's review, and its explanations go to the run's result in Open workflows.
+[prompts]
+codex = """
+Review this pull request for:
+- Correctness: bugs, edge cases, and error handling
+- Design, readability, and maintainability
+- Security and performance
+- Whether tests exist and are adequate
+- Whether the description matches the implementation
+"""
+claude = """
+Check this pull request and Codex's review.
+Review the diff and related code, and look for important problems the review
+missed. Check each of Codex's findings for correctness, evidence, severity,
+clarity, and duplication. Apply the changes they need, and explain why and
+what changed. Keep your additional findings separate from Codex's, with their
+location, evidence, and impact.
+"""
