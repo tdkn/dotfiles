@@ -29,3 +29,14 @@ jobs:
           fetch-depth: 2
       - uses: jdx/mise-action@v5.3.0
       - run: mise run ci:secrets
+
+  test:
+    # The checks run zsh, which the macOS runners have preinstalled.
+    runs-on: macos-latest
+    timeout-minutes: 10
+    env:
+      MISE_ENABLE_TOOLS: bun,node
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: jdx/mise-action@v5.3.0
+      - run: mise run ci:test

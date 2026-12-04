@@ -94,13 +94,10 @@ skill, kept with the upstream `LICENSE` that its MIT license requires. It is
 copied rather than installed with apm, because apm stalls while resolving the
 large t3code repository. Nothing updates the copy, so after updating T3 Code,
 replace it with the version for the installed release and review the diff.
-Do not edit the copy, because the next update overwrites it.
+The tests reject an edited copy, because the next update overwrites it.
 
 ```sh
-v=$(t3 --version | awk '{print $2}')
-gh api -H 'Accept: application/vnd.github.raw' \
-  "repos/pingdotgg/t3code/contents/skills/t3-workflows/SKILL.md?ref=$v" \
-  > ~/.dotfiles/agents/skills/t3-workflows/SKILL.md
+mise run update-t3-workflows-skill
 ```
 
 ## Migrating a symlinked `~/.apm`
