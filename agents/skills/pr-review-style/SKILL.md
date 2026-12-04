@@ -15,10 +15,9 @@ This skill sets only the format and tone of a GitHub pull request review. It
 does not widen or narrow review scope or finding criteria, which come from
 repository instructions, the user's request, and the review procedure in use.
 
-A review is a Summary plus inline comments. Labels, placement, and the
-first-line format are fixed. Body length and supporting format fit the content.
-Write in the language of the PR description and existing reviews, except for
-the fixed Summary when there are no findings, and keep labels in English.
+Every review has a Summary. Add inline comments where applicable.
+Match the language of the PR description and existing reviews
+when writing free-form text. Keep labels in English.
 
 ## Tone
 
@@ -26,10 +25,10 @@ People read these comments, and flat, mechanical wording reads as cold or
 rude. Write as a considerate colleague would. Politeness shapes wording only.
 It never changes a label, blurs a fact, or hides what must happen before merge.
 
-- Write about the code, not the author: "This loop never exits when ...", not
-  "You forgot to ...".
-- Phrase requested changes as requests or proposals with a reason, such as
-  "Could we ...?" or "How about ...?", not bare commands such as "Fix this."
+- Describe the behavior or wording under review. Avoid judgments about the author.
+- When asking the author to fix a problem, explain who is affected and how
+  before proposing the change. Optional preferences can be brief.
+  Phrase requests courteously, for example, "Could we ...?"
 - Leave out words that blame or belittle, such as "obviously", "clearly",
   "just", "simply", "wrong", or "should have".
 - Phrase an `[ASK]` as a genuine question, not a rhetorical one that implies a
@@ -44,46 +43,63 @@ It never changes a label, blurs a fact, or hides what must happen before merge.
 
 ## Summary
 
-- Determine the overall outcome using the highest applicable item below:
-  - Changes required before merge. A comment carries `[BLOCKING]`.
+- Verify the author's GitHub login on the PR. Write `@login` alone on the
+  first line, followed by a blank line. This is the only author mention in the
+  review. Omit it if the login is unverified or applicable instructions forbid it.
+- Choose the first applicable outcome below. Count new findings and any
+  previously reported findings you confirm still apply to the current revision.
+  Judge their severity and blocking status on the current evidence. If an
+  existing finding determines the verdict, link to its discussion in the opening.
+  - Resolution required before merge. At least one item is `[BLOCKING]`.
+    Say whether the author needs to make a change, answer a question, or both.
   - Verdict on hold. A limit on the review side, which no answer from the
     author can resolve, keeps the verdict from being settled. Next, state what
     the verdict needs, such as "I'll take another look once CI finishes.", not
     what was left undone.
   - Changes recommended but not required before merge. There is an `[ISSUE]`
     without `[BLOCKING]`.
-  - Optional comments only. Every comment is `[IMO]`, `[NIT]`, or an `[ASK]`
-    without `[BLOCKING]`.
-  - No findings. There are no comments.
-- When the outcome is no findings, write exactly `LGTM :+1:` as the Summary.
-- For other outcomes, open with one sentence stating the review's overall
-  outcome. The list gives the meaning, not the wording: write "There is one
-  point I'd like you to address before merge.", not "Changes required before
-  merge."
-- For outcomes other than no findings, a short thanks such as "Thanks for the
-  fix." may lead in and does not count toward the sentence limit. Skip praise
-  that is generic or not backed by the review.
-- For those outcomes, after the opening sentence, add only what the author
-  needs to act on the review, such as an assumption the findings depend on.
-  Keep the Summary to one to three sentences, with no habitual headings or
-  bullet lists.
-- Do not repeat inline content, titles, counts, categories, or per-file lists.
-  Do not list what the PR changes, which checks found nothing, or what the
-  review did or did not check, such as tests not run. Report the review's
-  verification scope to the user, not in the review.
-- Handle points that cannot go inline, such as cross-cutting concerns or
-  findings on lines outside the diff, in the Summary without duplicating them
-  inline. Give each the same first line as an inline comment and name its file
-  and line. They do not count toward the sentence limit.
+  - Optional comments only. There is at least one item, and each is `[IMO]`,
+    `[NIT]`, or an `[ASK]` without `[BLOCKING]`.
+  - No findings. The review is complete and there are no outstanding findings.
+- When the selected outcome is no findings, write exactly `LGTM :+1:` as the
+  verdict paragraph. It follows the author mention or stands alone if omitted.
+- For other outcomes, state the verdict in your own words in one sentence,
+  then add only what the author needs to act, such as a relevant assumption.
+  Keep this opening to one to three sentences. The author mention, an optional
+  brief thanks, tables, replacement blocks, and separate findings do not count
+  toward this limit. Skip generic praise, routine headings, and bullet lists.
+- Do not recap the PR changes or repeat inline content, titles, counts,
+  categories, or per-file lists. Report the reviewer's verification scope
+  to the user. Cite results in the review when they explain a specific finding.
+- For a code finding with no suitable diff line, such as a missing file,
+  use the same bold first line in the Summary as for an inline comment.
+  Include the relevant file and line when citing code.
 - Use wording that implies approval, such as "LGTM" or "ready to merge", only
   when the outcome is optional comments only or no findings.
 
+### PR description edits
+
+After the verdict, put the requested PR description edits in one compact
+two-column table, one row per edit. Start the left cell with the labels and
+a short quote or heading. Explain the discrepancy with the facts, implementation,
+or verification results and its effect on readers or users. For an optional
+wording change, a brief reason is enough. Link to supporting lines if useful.
+
+| Wording and impact | Suggested edit |
+| --- | --- |
+| [P2][ISSUE] “Enabled by default” could lead readers to skip setup. Notifications start disabled. | Turn on notifications in Settings to receive alerts. |
+
+Put ready-to-paste wording in the right cell. If line breaks or Markdown
+syntax must survive copying, refer from that cell to a fenced block below
+the table containing the exact replacement for that row. For a deletion,
+say what to remove. If only the author knows a required fact, ask for it.
+
 ## Inline comments
 
-Each comment makes one point. Its first line is a single bold line of the fixed
-labels and the specific point. After a blank line come the evidence, impact,
-and fix as needed. A reader must be able to judge and act on the comment
-without the Summary or other comments.
+Each comment makes one point. Put the labels and the specific point on a single
+bold first line. After a blank line, add evidence, any impact the first line
+leaves out, and the proposed fix as needed. A reader must be able to judge and
+act on the comment without the Summary or other comments.
 
 ### Labels
 
@@ -108,15 +124,16 @@ Only `[ISSUE]` takes a priority.
 ### Blocking
 
 Append `[BLOCKING]` to an `[ISSUE]` or `[ASK]` that must be resolved before
-merge, and explain why in the body. Only `[BLOCKING]` comments must be resolved
-before merge. Priority does not decide blocking, except that `P0` is always
-`[BLOCKING]`. `[IMO]` and `[NIT]` never take `[BLOCKING]`.
+merge. Explain why in the comment body or the table's left cell. Only items
+marked `[BLOCKING]` must be resolved before merge. Priority does not decide
+blocking, except that `P0` is always `[BLOCKING]`. `[IMO]` and `[NIT]`
+never take `[BLOCKING]`.
 
 ### First line
 
 ```markdown
-**[P1][ISSUE][BLOCKING] Specific problem or requested change**
-**[P2][ISSUE] Specific problem or requested change**
+**[P1][ISSUE][BLOCKING] Specific problem and impact**
+**[P2][ISSUE] Specific problem and impact**
 **[ASK][BLOCKING] Question that must be answered before merge**
 **[ASK] Question needed to reach a judgment**
 **[IMO] Specific improvement**
@@ -136,9 +153,8 @@ before merge. Priority does not decide blocking, except that `P0` is always
 ````markdown
 **[P2][ISSUE] `retries` is never decremented, so the loop never ends while the API is down**
 
-`fetchWithRetry` retries until a request succeeds, so while the API is
-unreachable the call never returns and the caller never sees the transport
-error. Could we decrement it in the loop condition?
+Callers cannot surface the transport error to users. Could we decrement
+the retry counter on each attempt?
 
 ```suggestion
   while (retries-- > 0) {
@@ -147,21 +163,25 @@ error. Could we decrement it in the loop condition?
 
 ## Placement and duplicates
 
-- Attach each comment to the diff line that causes the problem, with the
-  smallest possible line range. If the cause is outside the diff, comment on a
-  diff line that shows it, or else handle the point in the Summary.
-- When one cause produces the same problem in several places, comment at one
-  representative place and list the others in the body.
-- Do not repost a point that an existing review comment or unresolved thread
-  already makes.
+- Place each request once, according to what the author needs to edit. For
+  code changes, use the smallest relevant diff range. If the cause is outside
+  the diff, use a changed line that shows the problem when one exists. A line
+  cited as evidence for a description edit belongs in the Summary table.
+- When one cause produces the same code problem in several places, comment
+  at one representative location and list the others in the body.
+- Use the existing discussion for a finding it already covers. If the problem
+  still occurs after an attempted fix or after the discussion closes, explain
+  what fails in the current revision. Link back if a new thread is needed.
+- Keep unrelated problems the PR neither introduces nor worsens out of requests
+  to its author. Report them separately to the user when useful. Open an issue
+  only at the user's request.
 
 ## Choosing labels
 
-- `[ISSUE]` means the current code has an error, a convention violation, or an
-  unmet requirement. If the code is correct and could only be better, use
-  `[IMO]`.
-- Do not post an unconfirmed defect as `[IMO]`. Use `[ASK]` only when a
-  specific question would settle the judgment. Otherwise drop the point.
+- Use `[ISSUE]` for an error, a convention violation, or an unmet requirement
+  in the code or PR description. Use `[IMO]` for an optional improvement.
+- Use `[ASK]` when a specific question would settle an uncertainty.
+  Reserve `[IMO]` for optional improvements to behavior you understand.
 - A written-convention violation that meets the finding criteria is an
   `[ISSUE]`, not a `[NIT]`, however small the change.
 - Do not invent findings to fill every label, and do not treat `[IMO]` or
