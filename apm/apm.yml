@@ -17,7 +17,9 @@ dependencies:
     - mattpocock/skills/skills/productivity/grill-me#main
     - mattpocock/skills/skills/productivity/grilling#main
     - shadcn/improve/skills/improve#main
-    - cursor/plugins/thermos#main
+    # Thermos has no Claude-native plugin manifest.
+    - git: cursor/plugins/thermos#main
+      targets: [agent-skills]
     - cursor/plugins/pstack/skills/unslop#main
     - android/skills/devtools/android-cli#main
     - android/skills/jetpack-compose/adaptive#main

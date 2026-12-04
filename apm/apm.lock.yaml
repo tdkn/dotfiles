@@ -1,6 +1,9 @@
-lockfile_version: '1'
-generated_at: '2026-11-24T05:23:27.584793+00:00'
-apm_version: 0.36.1
+lockfile_version: '4'
+generated_at: '2026-12-04T06:59:36.469474+00:00'
+apm_version: 0.39.4
+manifest_targets:
+- agent-skills
+- claude
 dependencies:
 - repo_url: android/skills
   name: android-cli
@@ -23,7 +26,7 @@ dependencies:
     .agents/skills/android-cli/SKILL.md: sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c
     .claude/skills/android-cli/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
     .claude/skills/android-cli/SKILL.md: sha256:d53f24079877c8fc69b7a6115a77a76c8c7f40716ba089fd738c10514bf11d4c
-  content_hash: sha256:472ace699351ba7974e1438c2dd41b2a8ec2310907f958b4532b59a59655f87b
+  content_hash: sha256:3a1e19ad214c4ed0bd0ee4c7e5c5da06b19f1e729f99214c66c30007ab1d1b52
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -113,7 +116,7 @@ dependencies:
     .claude/skills/adaptive/references/foldable-tabletop.md: sha256:5133e364ce466df05a3c012565f237b6fa27f853dbc92d2d65982045c20f2a79
     .claude/skills/adaptive/references/keyboard_shortcuts.md: sha256:72c2876b4c805f00b00c948f00f0e41d9a3d2c9207a38262f45cd2ab03327513
     .claude/skills/adaptive/references/tooltips.md: sha256:c87d96b2da4488cbbfd097a25a6b4557c48de055df96c7602bd7cb2966d2e4e9
-  content_hash: sha256:51a6d5171b9a87329658d7d7d84a3a3af4f8f56a07b79da7cae0fb81e2455a9a
+  content_hash: sha256:7b1131e957e55f3dace67643873a0a57e6cfc8ac313e842ff0833565d66ae4a6
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -175,7 +178,7 @@ dependencies:
     : sha256:61da756af1fdbfc6204075d24e4b917e1e0ceb1c8132600c77833a7deadee915
     .claude/skills/migrate-xml-views-to-jetpack-compose/references/identify-optimal-xml-candidate.md: sha256:acd036633dd2c1b0d286be9340f8565143f6700cb2fa8e3c04c0e10d886eb1ba
     .claude/skills/migrate-xml-views-to-jetpack-compose/references/xml-layout-migration.md: sha256:4bcd207629d430cedfc66db4a6b6ec5de17586a1cd243c51f875e53f66e24e03
-  content_hash: sha256:57a078b98f2b2f4d8729da4d705294748bf3b9b27e23b929681a4f69ca55d4ac
+  content_hash: sha256:5f818dfe7845babf7ec7a5d2486364f567fe640c09454ea38ae328e251d7ce52
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -309,7 +312,7 @@ dependencies:
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md: sha256:2a19b4d03973c179eb4e4be8f95f9b728af34b55015619dde73dcd72af916e8c
     .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md: sha256:d0cb99ae3054cf463a598fd348d3d9a07aa4b6805ab22121bdc11561a60b1f64
     .claude/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md: sha256:38177e9be4bf6394252308a3751b980f4bd5ff197aa0152784e6356cb78ed3ce
-  content_hash: sha256:2c6e286bf9036cf700fbf62ffc9c2e78d379e46cf1004029f562db0a7395b697
+  content_hash: sha256:eaaf4e96759a49bdf52ac4b9db6e6176299ab4c2a964fd655d77f4af4ed6dd5f
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -367,7 +370,7 @@ dependencies:
     .claude/skills/r8-analyzer/scripts/analyze.py: sha256:59b55ac94cc1509e244792edeef26111b048d130eb74b6eb4f14ad5f1f30473b
     .claude/skills/r8-analyzer/scripts/convert_pb_to_json.py: sha256:06397052c96d80cc0ffd7077faf197555c2e9c9363a7fff59ae84f28169998e2
     .claude/skills/r8-analyzer/scripts/keep_radius_pb2.py: sha256:37f0f038d7870c71b8d3cdd5b9b9361d79bde265e2754e3ffd511f53107a2e1a
-  content_hash: sha256:ee619a43698c5f513cf0c72461ff334cd17ecc8a36a9cbd5bbeb0a8b80eee38f
+  content_hash: sha256:7a842a21949cf2cba44fd5942e7fb8569e2fef84f1ba037ba80130f09a205ca2
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -445,7 +448,7 @@ dependencies:
     .claude/skills/play-policy-insights/scripts/play_store_scraper.py: sha256:1a7cfce2b04659ec5d003ccaebf2dc6b57b9280fadb287e31dc7cf50fbea92eb
     .claude/skills/play-policy-insights/scripts/scanner.py: sha256:48b2f3058558501c35a8257288811c3f37f5420fb0a0fc38bee5a6c9e78ed50b
     .claude/skills/play-policy-insights/scripts/template_engine.py: sha256:766140144502ff1f3f84749df2fc93f634da0b9aa3160054eae8f5f922f5e467
-  content_hash: sha256:9e8451c647f1648a14547bdadc3305aeed04b216e82389a95daab7d95f61d0ef
+  content_hash: sha256:b0f89aa48f8f78231d1435a69e141b0108862e5a99d65f14c68ce3dee4828d99
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -573,7 +576,7 @@ dependencies:
     .claude/skills/android-profiler/references/env_setup.md: sha256:5ff9c508c870b5c08e1b718320ecf0419caf86b35a7ccd89237da419f4bc2420
     .claude/skills/android-profiler/references/perfetto/setup.md: sha256:5a8762eac4d576d15d30e1d222b7a771117611cd725be4bd7514194eded1f9c5
     .claude/skills/android-profiler/references/perfetto/sql.md: sha256:e1e3bb74f74f79ddd0ba45c1af71fba546febd053a69d0a6ff54de162635b190
-  content_hash: sha256:36cf47c9445e7dd7816cb3b47221efc6895051ca8223631e360b8a9009fc4f04
+  content_hash: sha256:713ba9f5bb91a27a4dfb68bb059dfa77862623f8d501910e2086716689f55471
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -599,7 +602,7 @@ dependencies:
     .agents/skills/android-intent-security/SKILL.md: sha256:42192fd36c206d5ff036093496bb05d51f1693c70fe1270fbbb1c82836aa614a
     .claude/skills/android-intent-security/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
     .claude/skills/android-intent-security/SKILL.md: sha256:42192fd36c206d5ff036093496bb05d51f1693c70fe1270fbbb1c82836aa614a
-  content_hash: sha256:044ee71b08d6f9bcb769b60f8084bf8978f98b01e549c683e05fcf93b4e832e7
+  content_hash: sha256:a02c6adb1316f603b830fbfca473e19792d810ae8aa2bd5e6a8fb156b05fda61
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -625,7 +628,7 @@ dependencies:
     .agents/skills/edge-to-edge/SKILL.md: sha256:4ca04cb6a5330b96e51410bc815f878b4ca642fba46fe5e1ad724c94e04d6eb8
     .claude/skills/edge-to-edge/LICENSE.txt: sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd
     .claude/skills/edge-to-edge/SKILL.md: sha256:4ca04cb6a5330b96e51410bc815f878b4ca642fba46fe5e1ad724c94e04d6eb8
-  content_hash: sha256:7db3c09f145f5bad71b09da526dad46cb8b2ace56e62e87aa2ca7e81a0b4790e
+  content_hash: sha256:a6a32c77cc3e75528b6d3f05daafd94a71f19713fa3a7463c7f3b77a409ba6bb
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -667,7 +670,7 @@ dependencies:
     .claude/skills/testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md: sha256:0761c0c972aa4e995b0ecf43b6d96bc2ff302529500705e6c4aff67fef52de5f
     .claude/skills/testing-setup/references/android/studio/preview/compose-screenshot-testing.md: sha256:331e7b2f11f87d7a9c8f633a69313649aac3020ffb984984117174f737f5460e
     .claude/skills/testing-setup/references/android/training/dependency-injection/hilt-testing.md: sha256:5e774a6ab09c0f469b4712ea8c468402b38dd4a19dce9570bacc49ad9af9c814
-  content_hash: sha256:e9b4f903be2d9772bfb9bd340fd1d8955a3e92ec67659fb8da8ee965616af48d
+  content_hash: sha256:d1d0c27bb5e6a49b7300a3255ad1a8c4f5213c9c9e6cc5c3a2627fe79457a61d
   carried_licenses:
   - path: LICENSE.txt
     source: LICENSE.txt
@@ -693,7 +696,7 @@ dependencies:
     .agents/skills/frontend-design/SKILL.md: sha256:d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3
     .claude/skills/frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
     .claude/skills/frontend-design/SKILL.md: sha256:d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3
-  content_hash: sha256:89496d5dd00f4810205f351759594fc2742bf8eea85a2f2b2d1de59f4bd91576
+  content_hash: sha256:d43ace63d22e3502ab5c53b63138dafd0431ed5fd2fa63320285c8167ab27de6
 - repo_url: ast-grep/agent-skill
   name: ast-grep
   host: github.com
@@ -715,7 +718,7 @@ dependencies:
     .agents/skills/ast-grep/references/rule_reference.md: sha256:9f6d2ba2f2dbde059f61f426c262abe943f548984496962c43c7cc6e44813ad6
     .claude/skills/ast-grep/SKILL.md: sha256:a84b673582781080bc8b0424c7dff8fba53a26e53d64f78471e1e2a962452e70
     .claude/skills/ast-grep/references/rule_reference.md: sha256:9f6d2ba2f2dbde059f61f426c262abe943f548984496962c43c7cc6e44813ad6
-  content_hash: sha256:606a5ff4093729267da84101c96f21a3a94a3120cadb379595402dcbf0a81be9
+  content_hash: sha256:39d6630a8dcfc43fe59f77cd3096979cdfb580455eaf2795c3ac6060e791870b
 - repo_url: cursor/plugins
   name: unslop
   host: github.com
@@ -737,7 +740,7 @@ dependencies:
     .agents/skills/unslop/SKILL.md: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
     .claude/skills/unslop/LICENSE: sha256:bc957ca6bee02792566a1a028d105e02e247c6e77cf057061674273da77b200e
     .claude/skills/unslop/SKILL.md: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
-  content_hash: sha256:9bace43ba8cc2c76bfd18ce3f508381f490013cac2116d747553cfcd5cb44c88
+  content_hash: sha256:196f4cd36109c35ca1ab51b38bd177d7980865e945aa0f5f00dfd3ac46e0a080
   carried_licenses:
   - path: LICENSE
     source: pstack/LICENSE
@@ -761,17 +764,6 @@ dependencies:
   - .agents/skills/thermos
   - .agents/skills/thermos/LICENSE
   - .agents/skills/thermos/SKILL.md
-  - .claude/agents/thermo-nuclear-code-quality-review-subagent.md
-  - .claude/agents/thermo-nuclear-review-subagent.md
-  - .claude/skills/thermo-nuclear-code-quality-review
-  - .claude/skills/thermo-nuclear-code-quality-review/LICENSE
-  - .claude/skills/thermo-nuclear-code-quality-review/SKILL.md
-  - .claude/skills/thermo-nuclear-review
-  - .claude/skills/thermo-nuclear-review/LICENSE
-  - .claude/skills/thermo-nuclear-review/SKILL.md
-  - .claude/skills/thermos
-  - .claude/skills/thermos/LICENSE
-  - .claude/skills/thermos/SKILL.md
   deployed_file_hashes:
     .agents/skills/thermo-nuclear-code-quality-review/LICENSE: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
     .agents/skills/thermo-nuclear-code-quality-review/SKILL.md: sha256:7faca08b51b643b2ddd0836f92af15574444024685dcc1e677dbbb39ae8c9e8f
@@ -779,15 +771,9 @@ dependencies:
     .agents/skills/thermo-nuclear-review/SKILL.md: sha256:5091011c4490932d40658ae958fb55b9aaca8e2bba5196860295ab945180e434
     .agents/skills/thermos/LICENSE: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
     .agents/skills/thermos/SKILL.md: sha256:c272effc404b126d34464e8a1dacec30f6757638db39088ca5afc58dd2c1f472
-    .claude/agents/thermo-nuclear-code-quality-review-subagent.md: sha256:636800f1e5acf501f339779a8867b95d633396930b3356a2b0c9a0018343f02d
-    .claude/agents/thermo-nuclear-review-subagent.md: sha256:9dfa8ed88d1ea5d775edb5557b8a8ecfa9f2977b904c55c902b0ceb648b563d0
-    .claude/skills/thermo-nuclear-code-quality-review/LICENSE: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
-    .claude/skills/thermo-nuclear-code-quality-review/SKILL.md: sha256:7faca08b51b643b2ddd0836f92af15574444024685dcc1e677dbbb39ae8c9e8f
-    .claude/skills/thermo-nuclear-review/LICENSE: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
-    .claude/skills/thermo-nuclear-review/SKILL.md: sha256:5091011c4490932d40658ae958fb55b9aaca8e2bba5196860295ab945180e434
-    .claude/skills/thermos/LICENSE: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
-    .claude/skills/thermos/SKILL.md: sha256:c272effc404b126d34464e8a1dacec30f6757638db39088ca5afc58dd2c1f472
-  content_hash: sha256:ee420ae5377749a6b453526774afd0b325a28911d99e073e86d10175d86e43d2
+  content_hash: sha256:6a66e51a93296f5ca954daabc3b353b8cd75b1592927eb271a40ad1cf4e5bf67
+  target_subset:
+  - agent-skills
   declared_license: MIT
   carried_licenses:
   - path: .apm/skills/thermo-nuclear-code-quality-review/LICENSE
@@ -829,7 +815,7 @@ dependencies:
     .agents/skills/create-agentsmd/SKILL.md: sha256:97b71d3f7c5e30e9f1740fcd7a45d4bf107b7887947cfd3ab92ac99dee294855
     .claude/skills/create-agentsmd/LICENSE: sha256:e32449d23085399adc1222f7a17408b730550258e51627c153cb108ca9955823
     .claude/skills/create-agentsmd/SKILL.md: sha256:97b71d3f7c5e30e9f1740fcd7a45d4bf107b7887947cfd3ab92ac99dee294855
-  content_hash: sha256:bfbdbb76b17cca970d1d624e36ce72b6847860d740581c8865da796c1fef8552
+  content_hash: sha256:e00f773656e4686c061fd6aa0642bd9f7fb8b2b2677e5cd8b0d253e10150a27a
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -859,7 +845,7 @@ dependencies:
     .claude/skills/show-me/LICENSE: sha256:5f13c18ea00ea5c1384f41745feeca774079164f7f59a92e4ac0899ad217b26f
     .claude/skills/show-me/SKILL.md: sha256:434a2346cc95e313b0d367d477dda2e23ba642dd2181757415a09500664af100
     .claude/skills/show-me/agents/openai.yaml: sha256:a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94
-  content_hash: sha256:2756b5bd62fd54b18e98e1f7a9b90855cd5d5b27935be516bb44720f824e6573
+  content_hash: sha256:093b6841835acd9106bc530314a58e4c5c31318eb51fee493f37f3ca39cb7595
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -889,7 +875,7 @@ dependencies:
     .claude/skills/grill-me/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .claude/skills/grill-me/SKILL.md: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
     .claude/skills/grill-me/agents/openai.yaml: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
-  content_hash: sha256:fe33aaa8e8dcd606107b1bfe3109f257b4a7e0f4907afd6506b62ccfb73cd1d3
+  content_hash: sha256:eb2880386e9259f4ca51167f518c81cea969850d8f45bd8f79f579dcbbad902e
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -919,7 +905,7 @@ dependencies:
     .claude/skills/grilling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
     .claude/skills/grilling/SKILL.md: sha256:a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2
     .claude/skills/grilling/agents/openai.yaml: sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b
-  content_hash: sha256:823f08ad33368a9626991e6782f7ae14b958e39ef8503f6bdb3b98a58d237a58
+  content_hash: sha256:e0e4918ef2675bf3bc0e48fa83c40446cd961c107afdf435cbc2daa774cb0efe
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -945,7 +931,7 @@ dependencies:
     .agents/skills/defuddle/SKILL.md: sha256:58902192d0433d133a35efc1b46cc49ceef891a465f9fd4e709d6e824c9561fb
     .claude/skills/defuddle/LICENSE: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
     .claude/skills/defuddle/SKILL.md: sha256:58902192d0433d133a35efc1b46cc49ceef891a465f9fd4e709d6e824c9561fb
-  content_hash: sha256:b10f03b625f0820b47736067f0453c35d28cd8983a042e646705f33236435a13
+  content_hash: sha256:32d753a7b9bf1e30dcabc38dc50bbf9bea92326b95e815dceff972de41b78549
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -975,7 +961,7 @@ dependencies:
     .claude/skills/json-canvas/LICENSE: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
     .claude/skills/json-canvas/SKILL.md: sha256:4db4e69eea910b598c249e41bcdda85a70856348adaf11c35371198e258d50a6
     .claude/skills/json-canvas/references/EXAMPLES.md: sha256:f5ce15a4b74643122396265e8c37c828874a4005794de2aee7030662968768eb
-  content_hash: sha256:262cf2ca4ff8fc6cd05044b39d951122323c5f083a013ecb04b20d234f784533
+  content_hash: sha256:ea05f2df96df5c9fc7e030288a6ea2def0515d0b23b5518462967e66342648a1
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -1001,7 +987,7 @@ dependencies:
     .agents/skills/knap/SKILL.md: sha256:252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a
     .claude/skills/knap/LICENSE: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
     .claude/skills/knap/SKILL.md: sha256:252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a
-  content_hash: sha256:39fb55befa73faf23a941e305de5b256d63c1af2f666e29463028ea157b6a8da
+  content_hash: sha256:fd6b4bacaca773193541a23eb11a5ff12d6aee43b5264f604d6d3c5c5915b1c4
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -1031,7 +1017,7 @@ dependencies:
     .claude/skills/obsidian-bases/LICENSE: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
     .claude/skills/obsidian-bases/SKILL.md: sha256:7a1659e2c00e7b74c8767002213dd977967ddd30dd15a7f33b693e783a4546e9
     .claude/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md: sha256:208fd63aead9bca1975626fea52605e6ab9434dc0529d923feb36b18b8877d3b
-  content_hash: sha256:f373a0863ebb8fcf9b0c22f7cfcc017edd5c9ffff1d4c4fbba5bbae5322063f5
+  content_hash: sha256:df365d84ec7be6943e190822a6202fcd6e2c498e2952cca3393727166beb7ea6
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -1057,7 +1043,7 @@ dependencies:
     .agents/skills/obsidian-cli/SKILL.md: sha256:28f66289b1cf1d245807766d4dafb6f5f76eadc986fe4a7f224da51f50aa7524
     .claude/skills/obsidian-cli/LICENSE: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
     .claude/skills/obsidian-cli/SKILL.md: sha256:28f66289b1cf1d245807766d4dafb6f5f76eadc986fe4a7f224da51f50aa7524
-  content_hash: sha256:e3bf3bbdceb49c4a56a00c3ddede4cfc34388b6295ede7df0958722fe47e2333
+  content_hash: sha256:82603e956fb49ccd04a0970f7bcff4305230dcb00fc55649cbc475d2d0d8cbb0
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -1083,7 +1069,7 @@ dependencies:
     .agents/skills/obsidian-headless/SKILL.md: sha256:8baf2318c12a085e260684ccb4f95012d7d8217f677188f58b1de22f31db4754
     .claude/skills/obsidian-headless/LICENSE: sha256:64c64d48361edfe8610016441bf593256ea9b67f133b00f47c55aa29ee878567
     .claude/skills/obsidian-headless/SKILL.md: sha256:8baf2318c12a085e260684ccb4f95012d7d8217f677188f58b1de22f31db4754
-  content_hash: sha256:4f3702e57c1aee33ff3e8d7c61882f9a50e48d5151812162bec47a24bed2d162
+  content_hash: sha256:c82735d9f4cf89675ee8ecc08f71bdd464476b50e89de940e02c8de0be303414
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -1121,7 +1107,7 @@ dependencies:
     .claude/skills/obsidian-markdown/references/CALLOUTS.md: sha256:9912ec2e3f8711f65b8ceb82cc19cbffc5e6f8ccf2ab627e18926c522c383d8b
     .claude/skills/obsidian-markdown/references/EMBEDS.md: sha256:63b6205507e28fb58cf200bc348a2b139e50ae739743e2e6316732148973cb7a
     .claude/skills/obsidian-markdown/references/PROPERTIES.md: sha256:f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c
-  content_hash: sha256:72036fef313b7dd1c3d7e1afa17ab747f7f925392f942f22eeb7b67c817c1973
+  content_hash: sha256:e43786117bb33f6bed7b75bddf4739a4bbe18cd67f370e19ffd4c652e0490ea6
   carried_licenses:
   - path: LICENSE
     source: plugins/obsidian/LICENSE
@@ -1159,7 +1145,7 @@ dependencies:
     .claude/skills/improve/references/audit-playbook.md: sha256:587c1b927070f3c28139ad95ac34cc21a7da32618cfeb966cb774e58a865d4c8
     .claude/skills/improve/references/closing-the-loop.md: sha256:5d526bb378e1783bbeb68d7af527776cbe98cde27a1aeccbd13e818e5b73b454
     .claude/skills/improve/references/plan-template.md: sha256:7be76dd3c29442288fa7cee4432fc6e95c2fdbf748c9b356344bf647c5f8722e
-  content_hash: sha256:b4768ee5c11cd620dee9b8c5c29bae56ae625e44f061807863088d70a3afa621
+  content_hash: sha256:cbe34548fca9b7af82d09ad4e4991c63d51eff5717abd089c31b6c27b0fc3d33
   carried_licenses:
   - path: LICENSE.md
     source: LICENSE.md
@@ -1169,7 +1155,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1178,7 +1164,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1187,7 +1173,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1196,7 +1182,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1205,7 +1191,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1214,7 +1200,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1223,7 +1209,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/item-behavior.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1232,7 +1218,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/container-properties.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1241,7 +1227,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/get-started.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1250,7 +1236,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1259,7 +1245,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/item-properties.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1268,7 +1254,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1277,7 +1263,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1286,7 +1272,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/guide/navigation/navigation-3/save-state.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1295,7 +1281,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1304,7 +1290,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/custom_cursors.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1313,7 +1299,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/foldable-tabletop.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1322,7 +1308,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/keyboard_shortcuts.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1331,7 +1317,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/adaptive/references/tooltips.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -1340,7 +1326,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-cli
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
@@ -1349,7 +1335,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-cli/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
@@ -1358,7 +1344,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-cli/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
@@ -1367,7 +1353,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-intent-security
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/security/android-intent-security
   active_owner: android/skills/security/android-intent-security
@@ -1376,7 +1362,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-intent-security/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/security/android-intent-security
   active_owner: android/skills/security/android-intent-security
@@ -1385,7 +1371,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-intent-security/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/security/android-intent-security
   active_owner: android/skills/security/android-intent-security
@@ -1394,7 +1380,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1403,7 +1389,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1412,7 +1398,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1421,7 +1407,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/analysis_orchestrator.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1430,7 +1416,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-sql/perfetto_sql.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1439,7 +1425,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/perfetto_trace_analysis.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1448,7 +1434,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_cpu.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1457,7 +1443,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_graphics.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1466,7 +1452,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_io.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1475,7 +1461,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_ipc.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1484,7 +1470,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_memory.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1493,7 +1479,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_power.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1502,7 +1488,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/per_candidate_analysis.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1511,7 +1497,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/triage.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1520,7 +1506,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/recording_orchestrator.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1529,7 +1515,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/perfetto_trace_recording.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1538,7 +1524,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/app_jank.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1547,7 +1533,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/cpu_profile.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1556,7 +1542,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/java_heap_dump.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1565,7 +1551,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/long_background.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1574,7 +1560,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/memory_counters.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1583,7 +1569,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/native_heap.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1592,7 +1578,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/sched_cpu.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1601,7 +1587,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/trace_config_reference.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1610,7 +1596,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/references/env_setup.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1619,7 +1605,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/references/perfetto/setup.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1628,7 +1614,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/android-profiler/references/perfetto/sql.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -1637,7 +1623,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/ast-grep
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
@@ -1646,7 +1632,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/ast-grep/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
@@ -1655,7 +1641,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/ast-grep/references/rule_reference.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
@@ -1664,7 +1650,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/create-agentsmd
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/awesome-copilot/skills/create-agentsmd
   active_owner: github/awesome-copilot/skills/create-agentsmd
@@ -1673,7 +1659,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/create-agentsmd/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/awesome-copilot/skills/create-agentsmd
   active_owner: github/awesome-copilot/skills/create-agentsmd
@@ -1682,7 +1668,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/create-agentsmd/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/awesome-copilot/skills/create-agentsmd
   active_owner: github/awesome-copilot/skills/create-agentsmd
@@ -1691,7 +1677,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/defuddle
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
@@ -1700,7 +1686,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/defuddle/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
@@ -1709,7 +1695,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/defuddle/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
@@ -1718,7 +1704,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/edge-to-edge
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/system/edge-to-edge
   active_owner: android/skills/system/edge-to-edge
@@ -1727,7 +1713,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/edge-to-edge/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/system/edge-to-edge
   active_owner: android/skills/system/edge-to-edge
@@ -1736,7 +1722,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/edge-to-edge/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/system/edge-to-edge
   active_owner: android/skills/system/edge-to-edge
@@ -1745,7 +1731,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/frontend-design
   runtime: null
-  scope: project
+  scope: user
   owners:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
@@ -1754,7 +1740,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/frontend-design/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
@@ -1763,7 +1749,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/frontend-design/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
@@ -1772,7 +1758,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grill-me
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -1781,7 +1767,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grill-me/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -1790,7 +1776,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grill-me/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -1799,7 +1785,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grill-me/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -1808,7 +1794,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grilling
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -1817,7 +1803,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grilling/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -1826,7 +1812,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grilling/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -1835,7 +1821,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/grilling/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -1844,7 +1830,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/improve
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1853,7 +1839,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/improve/LICENSE.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1862,7 +1848,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/improve/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1871,7 +1857,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/improve/references/audit-playbook.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1880,7 +1866,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/improve/references/closing-the-loop.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1889,7 +1875,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/improve/references/plan-template.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -1898,7 +1884,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/json-canvas
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -1907,7 +1893,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/json-canvas/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -1916,7 +1902,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/json-canvas/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -1925,7 +1911,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/json-canvas/references/EXAMPLES.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -1934,7 +1920,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/knap
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
@@ -1943,7 +1929,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/knap/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
@@ -1952,7 +1938,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/knap/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
@@ -1961,7 +1947,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -1970,7 +1956,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -1979,7 +1965,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -1988,7 +1974,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/analysis-of-the-project-and-layout.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -1997,7 +1983,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/designsystems/migrate-xml-theme-to-compose.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -2006,7 +1992,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/migrate/interoperability-apis/compose-in-views.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -2015,7 +2001,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/migrate/interoperability-apis/views-in-compose.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -2024,7 +2010,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/setup-compose-dependencies-and-compiler.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -2033,7 +2019,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/identify-optimal-xml-candidate.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -2042,7 +2028,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose/references/xml-layout-migration.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -2051,7 +2037,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2060,7 +2046,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2069,7 +2055,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2078,7 +2064,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2087,7 +2073,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2096,7 +2082,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2105,7 +2091,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basic.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2114,7 +2100,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2123,7 +2109,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basicsaveable.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2132,7 +2118,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/bottomsheet.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2141,7 +2127,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/common-ui.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2150,7 +2136,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional-transitions.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2159,7 +2145,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2168,7 +2154,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-custommatcher.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2177,7 +2163,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-staticuri.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2186,7 +2172,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2195,7 +2181,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-uriarguments.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2204,7 +2190,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/dialog.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2213,7 +2199,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/lifecycle-owner.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2222,7 +2208,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2231,7 +2217,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/material-supportingpane.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2240,7 +2226,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-hilt.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2249,7 +2235,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-koin.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2258,7 +2244,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/multiple-backstacks.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2267,7 +2253,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/passingarguments.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2276,7 +2262,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/results-event.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2285,7 +2271,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2294,7 +2280,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2303,7 +2289,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2312,7 +2298,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -2321,7 +2307,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-bases
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -2330,7 +2316,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-bases/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -2339,7 +2325,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-bases/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -2348,7 +2334,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -2357,7 +2343,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-cli
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
@@ -2366,7 +2352,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-cli/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
@@ -2375,7 +2361,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-cli/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
@@ -2384,7 +2370,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-headless
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
@@ -2393,7 +2379,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-headless/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
@@ -2402,7 +2388,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-headless/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
@@ -2411,7 +2397,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-markdown
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -2420,7 +2406,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-markdown/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -2429,7 +2415,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-markdown/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -2438,7 +2424,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-markdown/references/CALLOUTS.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -2447,7 +2433,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-markdown/references/EMBEDS.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -2456,7 +2442,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/obsidian-markdown/references/PROPERTIES.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -2465,7 +2451,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2474,7 +2460,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2483,7 +2469,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2492,7 +2478,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/common_mandates.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2501,7 +2487,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/compliance_report_template.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2510,7 +2496,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/critic.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2519,7 +2505,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/goal_data_safety.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2528,7 +2514,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/goal_permissions_and_apis.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2537,7 +2523,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/goal_user_account.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2546,7 +2532,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/policies.json
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2555,7 +2541,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/resources/scanner_config.json
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2564,7 +2550,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/scripts/generate_report.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2573,7 +2559,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/scripts/orchestrator.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2582,7 +2568,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/scripts/play_store_scraper.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2591,7 +2577,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/scripts/scanner.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2600,7 +2586,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/play-policy-insights/scripts/template_engine.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -2609,7 +2595,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2618,7 +2604,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2627,7 +2613,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2636,7 +2622,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/CONFIGURATION.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2645,7 +2631,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2654,7 +2640,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/INSPECT-RULES.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2663,7 +2649,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/REPORT_FORMAT.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2672,7 +2658,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2681,7 +2667,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/scripts/analyze.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2690,7 +2676,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/scripts/convert_pb_to_json.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2699,7 +2685,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/r8-analyzer/scripts/keep_radius_pb2.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -2708,7 +2694,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/show-me
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -2717,7 +2703,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/show-me/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -2726,7 +2712,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/show-me/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -2735,7 +2721,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/show-me/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -2744,7 +2730,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2753,7 +2739,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2762,7 +2748,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2771,7 +2757,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup/references/android/develop/ui/compose/testing/common-patterns.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2780,7 +2766,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2789,7 +2775,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup/references/android/studio/preview/compose-screenshot-testing.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2798,7 +2784,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/testing-setup/references/android/training/dependency-injection/hilt-testing.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -2807,7 +2793,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermo-nuclear-code-quality-review
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2816,7 +2802,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermo-nuclear-code-quality-review/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2825,7 +2811,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermo-nuclear-code-quality-review/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2834,7 +2820,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermo-nuclear-review
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2843,7 +2829,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermo-nuclear-review/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2852,7 +2838,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermo-nuclear-review/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2861,7 +2847,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermos
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2870,7 +2856,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermos/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2879,7 +2865,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/thermos/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/thermos
   active_owner: cursor/plugins/thermos
@@ -2888,7 +2874,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/unslop
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
@@ -2897,7 +2883,7 @@ deployments:
   target: agent-skills
   value: .agents/skills/unslop/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
@@ -2906,34 +2892,16 @@ deployments:
   target: agent-skills
   value: .agents/skills/unslop/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
   content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
 - kind: project-relative
   target: claude
-  value: .claude/agents/thermo-nuclear-code-quality-review-subagent.md
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:636800f1e5acf501f339779a8867b95d633396930b3356a2b0c9a0018343f02d
-- kind: project-relative
-  target: claude
-  value: .claude/agents/thermo-nuclear-review-subagent.md
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:9dfa8ed88d1ea5d775edb5557b8a8ecfa9f2977b904c55c902b0ceb648b563d0
-- kind: project-relative
-  target: claude
   value: .claude/skills/adaptive
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2942,7 +2910,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2951,7 +2919,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2960,7 +2928,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/container-behavior.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2969,7 +2937,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/get-started.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2978,7 +2946,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2987,7 +2955,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/flexbox/item-behavior.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -2996,7 +2964,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/container-properties.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3005,7 +2973,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/get-started.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3014,7 +2982,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3023,7 +2991,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/grid/item-properties.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3032,7 +3000,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/develop/ui/compose/layouts/adaptive/mediaquery/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3041,7 +3009,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3050,7 +3018,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/guide/navigation/navigation-3/save-state.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3059,7 +3027,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3068,7 +3036,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/custom_cursors.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3077,7 +3045,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/foldable-tabletop.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3086,7 +3054,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/keyboard_shortcuts.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3095,7 +3063,7 @@ deployments:
   target: claude
   value: .claude/skills/adaptive/references/tooltips.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/adaptive
   active_owner: android/skills/jetpack-compose/adaptive
@@ -3104,7 +3072,7 @@ deployments:
   target: claude
   value: .claude/skills/android-cli
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
@@ -3113,7 +3081,7 @@ deployments:
   target: claude
   value: .claude/skills/android-cli/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
@@ -3122,7 +3090,7 @@ deployments:
   target: claude
   value: .claude/skills/android-cli/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/devtools/android-cli
   active_owner: android/skills/devtools/android-cli
@@ -3131,7 +3099,7 @@ deployments:
   target: claude
   value: .claude/skills/android-intent-security
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/security/android-intent-security
   active_owner: android/skills/security/android-intent-security
@@ -3140,7 +3108,7 @@ deployments:
   target: claude
   value: .claude/skills/android-intent-security/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/security/android-intent-security
   active_owner: android/skills/security/android-intent-security
@@ -3149,7 +3117,7 @@ deployments:
   target: claude
   value: .claude/skills/android-intent-security/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/security/android-intent-security
   active_owner: android/skills/security/android-intent-security
@@ -3158,7 +3126,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3167,7 +3135,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3176,7 +3144,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3185,7 +3153,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/analysis_orchestrator.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3194,7 +3162,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-sql/perfetto_sql.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3203,7 +3171,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/perfetto_trace_analysis.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3212,7 +3180,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_cpu.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3221,7 +3189,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_graphics.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3230,7 +3198,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_io.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3239,7 +3207,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_ipc.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3248,7 +3216,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_memory.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3257,7 +3225,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/hints/hints_power.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3266,7 +3234,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/per_candidate_analysis.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3275,7 +3243,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/analysis/workflows/perfetto-trace-analysis/references/triage.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3284,7 +3252,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/recording_orchestrator.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3293,7 +3261,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/perfetto_trace_recording.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3302,7 +3270,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/app_jank.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3311,7 +3279,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/cpu_profile.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3320,7 +3288,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/java_heap_dump.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3329,7 +3297,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/long_background.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3338,7 +3306,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/memory_counters.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3347,7 +3315,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/native_heap.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3356,7 +3324,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/example-configs/sched_cpu.pftxt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3365,7 +3333,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/recording/workflows/perfetto-trace-recording/references/trace_config_reference.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3374,7 +3342,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/references/env_setup.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3383,7 +3351,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/references/perfetto/setup.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3392,7 +3360,7 @@ deployments:
   target: claude
   value: .claude/skills/android-profiler/references/perfetto/sql.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/profilers/android-profiler
   active_owner: android/skills/profilers/android-profiler
@@ -3401,7 +3369,7 @@ deployments:
   target: claude
   value: .claude/skills/ast-grep
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
@@ -3410,7 +3378,7 @@ deployments:
   target: claude
   value: .claude/skills/ast-grep/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
@@ -3419,7 +3387,7 @@ deployments:
   target: claude
   value: .claude/skills/ast-grep/references/rule_reference.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
@@ -3428,7 +3396,7 @@ deployments:
   target: claude
   value: .claude/skills/create-agentsmd
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/awesome-copilot/skills/create-agentsmd
   active_owner: github/awesome-copilot/skills/create-agentsmd
@@ -3437,7 +3405,7 @@ deployments:
   target: claude
   value: .claude/skills/create-agentsmd/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/awesome-copilot/skills/create-agentsmd
   active_owner: github/awesome-copilot/skills/create-agentsmd
@@ -3446,7 +3414,7 @@ deployments:
   target: claude
   value: .claude/skills/create-agentsmd/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - github/awesome-copilot/skills/create-agentsmd
   active_owner: github/awesome-copilot/skills/create-agentsmd
@@ -3455,7 +3423,7 @@ deployments:
   target: claude
   value: .claude/skills/defuddle
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
@@ -3464,7 +3432,7 @@ deployments:
   target: claude
   value: .claude/skills/defuddle/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
@@ -3473,7 +3441,7 @@ deployments:
   target: claude
   value: .claude/skills/defuddle/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/defuddle
@@ -3482,7 +3450,7 @@ deployments:
   target: claude
   value: .claude/skills/edge-to-edge
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/system/edge-to-edge
   active_owner: android/skills/system/edge-to-edge
@@ -3491,7 +3459,7 @@ deployments:
   target: claude
   value: .claude/skills/edge-to-edge/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/system/edge-to-edge
   active_owner: android/skills/system/edge-to-edge
@@ -3500,7 +3468,7 @@ deployments:
   target: claude
   value: .claude/skills/edge-to-edge/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/system/edge-to-edge
   active_owner: android/skills/system/edge-to-edge
@@ -3509,7 +3477,7 @@ deployments:
   target: claude
   value: .claude/skills/frontend-design
   runtime: null
-  scope: project
+  scope: user
   owners:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
@@ -3518,7 +3486,7 @@ deployments:
   target: claude
   value: .claude/skills/frontend-design/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
@@ -3527,7 +3495,7 @@ deployments:
   target: claude
   value: .claude/skills/frontend-design/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
@@ -3536,7 +3504,7 @@ deployments:
   target: claude
   value: .claude/skills/grill-me
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -3545,7 +3513,7 @@ deployments:
   target: claude
   value: .claude/skills/grill-me/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -3554,7 +3522,7 @@ deployments:
   target: claude
   value: .claude/skills/grill-me/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -3563,7 +3531,7 @@ deployments:
   target: claude
   value: .claude/skills/grill-me/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grill-me
   active_owner: mattpocock/skills/skills/productivity/grill-me
@@ -3572,7 +3540,7 @@ deployments:
   target: claude
   value: .claude/skills/grilling
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -3581,7 +3549,7 @@ deployments:
   target: claude
   value: .claude/skills/grilling/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -3590,7 +3558,7 @@ deployments:
   target: claude
   value: .claude/skills/grilling/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -3599,7 +3567,7 @@ deployments:
   target: claude
   value: .claude/skills/grilling/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - mattpocock/skills/skills/productivity/grilling
   active_owner: mattpocock/skills/skills/productivity/grilling
@@ -3608,7 +3576,7 @@ deployments:
   target: claude
   value: .claude/skills/improve
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -3617,7 +3585,7 @@ deployments:
   target: claude
   value: .claude/skills/improve/LICENSE.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -3626,7 +3594,7 @@ deployments:
   target: claude
   value: .claude/skills/improve/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -3635,7 +3603,7 @@ deployments:
   target: claude
   value: .claude/skills/improve/references/audit-playbook.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -3644,7 +3612,7 @@ deployments:
   target: claude
   value: .claude/skills/improve/references/closing-the-loop.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -3653,7 +3621,7 @@ deployments:
   target: claude
   value: .claude/skills/improve/references/plan-template.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
@@ -3662,7 +3630,7 @@ deployments:
   target: claude
   value: .claude/skills/json-canvas
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -3671,7 +3639,7 @@ deployments:
   target: claude
   value: .claude/skills/json-canvas/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -3680,7 +3648,7 @@ deployments:
   target: claude
   value: .claude/skills/json-canvas/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -3689,7 +3657,7 @@ deployments:
   target: claude
   value: .claude/skills/json-canvas/references/EXAMPLES.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/json-canvas
@@ -3698,7 +3666,7 @@ deployments:
   target: claude
   value: .claude/skills/knap
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
@@ -3707,7 +3675,7 @@ deployments:
   target: claude
   value: .claude/skills/knap/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
@@ -3716,7 +3684,7 @@ deployments:
   target: claude
   value: .claude/skills/knap/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/knap
@@ -3725,7 +3693,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3734,7 +3702,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3743,7 +3711,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3752,7 +3720,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/analysis-of-the-project-and-layout.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3761,7 +3729,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/designsystems/migrate-xml-theme-to-compose.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3770,7 +3738,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/migrate/interoperability-apis/compose-in-views.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3779,7 +3747,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/migrate/interoperability-apis/views-in-compose.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3788,7 +3756,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/android/develop/ui/compose/setup-compose-dependencies-and-compiler.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3797,7 +3765,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/identify-optimal-xml-candidate.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3806,7 +3774,7 @@ deployments:
   target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose/references/xml-layout-migration.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
@@ -3815,7 +3783,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3824,7 +3792,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3833,7 +3801,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3842,7 +3810,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/index.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3851,7 +3819,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/migration-guide.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3860,7 +3828,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/animations.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3869,7 +3837,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basic.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3878,7 +3846,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basicdsl.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3887,7 +3855,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/basicsaveable.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3896,7 +3864,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/bottomsheet.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3905,7 +3873,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/common-ui.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3914,7 +3882,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional-transitions.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3923,7 +3891,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/conditional.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3932,7 +3900,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-custommatcher.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3941,7 +3909,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-staticuri.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3950,7 +3918,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-syntheticbackstack.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3959,7 +3927,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/deeplinks-uriarguments.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3968,7 +3936,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/dialog.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3977,7 +3945,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/lifecycle-owner.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3986,7 +3954,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/material-listdetail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -3995,7 +3963,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/material-supportingpane.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4004,7 +3972,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-hilt.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4013,7 +3981,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/modular-koin.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4022,7 +3990,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/multiple-backstacks.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4031,7 +3999,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/passingarguments.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4040,7 +4008,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/results-event.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4049,7 +4017,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/results-state.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4058,7 +4026,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-listdetail.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4067,7 +4035,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/navigation-3/recipes/scenes-twopane.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4076,7 +4044,7 @@ deployments:
   target: claude
   value: .claude/skills/navigation-3/references/android/guide/navigation/type-safe-destinations.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/navigation/navigation-3
   active_owner: android/skills/navigation/navigation-3
@@ -4085,7 +4053,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-bases
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -4094,7 +4062,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-bases/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -4103,7 +4071,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-bases/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -4112,7 +4080,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-bases
@@ -4121,7 +4089,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-cli
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
@@ -4130,7 +4098,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-cli/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
@@ -4139,7 +4107,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-cli/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli
@@ -4148,7 +4116,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-headless
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
@@ -4157,7 +4125,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-headless/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
@@ -4166,7 +4134,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-headless/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless
@@ -4175,7 +4143,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-markdown
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -4184,7 +4152,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-markdown/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -4193,7 +4161,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-markdown/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -4202,7 +4170,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-markdown/references/CALLOUTS.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -4211,7 +4179,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-markdown/references/EMBEDS.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -4220,7 +4188,7 @@ deployments:
   target: claude
   value: .claude/skills/obsidian-markdown/references/PROPERTIES.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
   active_owner: obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown
@@ -4229,7 +4197,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4238,7 +4206,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4247,7 +4215,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4256,7 +4224,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/common_mandates.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4265,7 +4233,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/compliance_report_template.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4274,7 +4242,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/critic.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4283,7 +4251,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/goal_data_safety.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4292,7 +4260,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/goal_permissions_and_apis.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4301,7 +4269,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/goal_user_account.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4310,7 +4278,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/policies.json
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4319,7 +4287,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/resources/scanner_config.json
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4328,7 +4296,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/scripts/generate_report.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4337,7 +4305,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/scripts/orchestrator.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4346,7 +4314,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/scripts/play_store_scraper.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4355,7 +4323,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/scripts/scanner.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4364,7 +4332,7 @@ deployments:
   target: claude
   value: .claude/skills/play-policy-insights/scripts/template_engine.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/play/play-policy-insights
   active_owner: android/skills/play/play-policy-insights
@@ -4373,7 +4341,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4382,7 +4350,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4391,7 +4359,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4400,7 +4368,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/references/CONFIGURATION.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4409,7 +4377,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/references/FULL_BUILD_CONFIG_ANALYZER.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4418,7 +4386,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/references/INSPECT-RULES.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4427,7 +4395,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/references/REPORT_FORMAT.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4436,7 +4404,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/references/android/topic/performance/app-optimization/enable-app-optimization.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4445,7 +4413,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/scripts/analyze.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4454,7 +4422,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/scripts/convert_pb_to_json.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4463,7 +4431,7 @@ deployments:
   target: claude
   value: .claude/skills/r8-analyzer/scripts/keep_radius_pb2.py
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
@@ -4472,7 +4440,7 @@ deployments:
   target: claude
   value: .claude/skills/show-me
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -4481,7 +4449,7 @@ deployments:
   target: claude
   value: .claude/skills/show-me/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -4490,7 +4458,7 @@ deployments:
   target: claude
   value: .claude/skills/show-me/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -4499,7 +4467,7 @@ deployments:
   target: claude
   value: .claude/skills/show-me/agents/openai.yaml
   runtime: null
-  scope: project
+  scope: user
   owners:
   - humanlayer/skills/plugins/show-me/skills/show-me
   active_owner: humanlayer/skills/plugins/show-me/skills/show-me
@@ -4508,7 +4476,7 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -4517,7 +4485,7 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup/LICENSE.txt
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -4526,7 +4494,7 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -4535,7 +4503,7 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup/references/android/develop/ui/compose/testing/common-patterns.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -4544,7 +4512,7 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup/references/android/studio/preview/compose-screenshot-testing-with-testsuites.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -4553,7 +4521,7 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup/references/android/studio/preview/compose-screenshot-testing.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
@@ -4562,97 +4530,16 @@ deployments:
   target: claude
   value: .claude/skills/testing-setup/references/android/training/dependency-injection/hilt-testing.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - android/skills/testing/testing-setup
   active_owner: android/skills/testing/testing-setup
   content_hash: sha256:5e774a6ab09c0f469b4712ea8c468402b38dd4a19dce9570bacc49ad9af9c814
 - kind: project-relative
   target: claude
-  value: .claude/skills/thermo-nuclear-code-quality-review
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermo-nuclear-code-quality-review/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermo-nuclear-code-quality-review/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:7faca08b51b643b2ddd0836f92af15574444024685dcc1e677dbbb39ae8c9e8f
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermo-nuclear-review
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermo-nuclear-review/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermo-nuclear-review/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:5091011c4490932d40658ae958fb55b9aaca8e2bba5196860295ab945180e434
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermos
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: null
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermos/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
-- kind: project-relative
-  target: claude
-  value: .claude/skills/thermos/SKILL.md
-  runtime: null
-  scope: project
-  owners:
-  - cursor/plugins/thermos
-  active_owner: cursor/plugins/thermos
-  content_hash: sha256:c272effc404b126d34464e8a1dacec30f6757638db39088ca5afc58dd2c1f472
-- kind: project-relative
-  target: claude
   value: .claude/skills/unslop
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
@@ -4661,7 +4548,7 @@ deployments:
   target: claude
   value: .claude/skills/unslop/LICENSE
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
@@ -4670,7 +4557,7 @@ deployments:
   target: claude
   value: .claude/skills/unslop/SKILL.md
   runtime: null
-  scope: project
+  scope: user
   owners:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
