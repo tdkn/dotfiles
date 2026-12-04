@@ -1,6 +1,6 @@
 [tools]
 betterleaks = "2.0.0-rc.11"
-hk = "2.13.0"
+hk = "2.15.0"
 
 [tasks.install-hooks]
 description = "Install the repository's hk pre-commit hook"
