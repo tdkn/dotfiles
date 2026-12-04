@@ -1,6 +1,11 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:recommended"],
-  "enabledManagers": ["mise"],
-  "includePaths": ["mise.toml"]
+  "timezone": "Asia/Tokyo",
+  "enabledManagers": ["mise", "apm"],
+  "includePaths": ["mise.toml", "apm/apm.yml"],
+  "apm": {
+    "extends": ["schedule:weekly", ":maintainLockFilesWeekly"],
+    "excludeCommitPaths": ["apm/.*", "apm/.*/**"]
+  }
 }

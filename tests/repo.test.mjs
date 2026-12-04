@@ -118,7 +118,7 @@ test("apm manifest lists only skills apm can track", () => {
   for (const dependency of Bun.YAML.parse(read("apm/apm.yml")).dependencies.apm) {
     const source = typeof dependency === "string" ? dependency : dependency.git;
     const [path, ref] = source.split("#");
-    assert.ok(ref, `${source}: add a branch ref such as #main so Dependabot can monitor it`);
+    assert.ok(ref, `${source}: add a branch ref such as #main so Renovate can monitor it`);
     const command = installedByCli[path.split("/").at(-1)];
     assert.equal(command, undefined, `${source}: ships with its CLI; install it with \`${command}\``);
   }
