@@ -17,3 +17,11 @@ description = "Update apm-managed skills and save the lockfile to dotfiles"
 # apm asks for confirmation before applying the update plan.
 interactive = true
 run = ["apm update -g", "apm install -g", "mise dot add ~/.apm/apm.lock.yaml"]
+
+[tasks.skills-install]
+description = "Install apm-managed skills from the edited manifest and save the lockfile to dotfiles"
+run = [
+  "mise dotfiles apply --force --yes ~/.apm/apm.yml",
+  "apm install -g",
+  "mise dot add ~/.apm/apm.lock.yaml",
+]

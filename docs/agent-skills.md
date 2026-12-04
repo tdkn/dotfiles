@@ -31,12 +31,11 @@ need no individual mapping. apm installs third-party skills alongside these link
 ## Third-party skills
 
 Add a third-party skill in `apm/apm.yml` with its upstream branch as a ref,
-such as `#main`. Copy the manifest, install, and save the updated lockfile:
+such as `#main`. Then run the task that copies the manifest, installs the
+skills, and saves the updated lockfile:
 
 ```sh
-mise dotfiles apply --force --yes ~/.apm/apm.yml
-apm install -g
-mise dot add ~/.apm/apm.lock.yaml
+mise run skills-install
 ```
 
 Review and commit the `apm/apm.lock.yaml` diff.

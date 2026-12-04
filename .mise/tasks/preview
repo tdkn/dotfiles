@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+#MISE description="Preview what a bootstrap would change on both architectures and lint Karabiner"
+set -euo pipefail
+
+mise bootstrap --dry-run --force-dotfiles
+
+case "$(uname -m)" in
+  arm64) other=macos-x64 ;;
+  *) other=macos-arm64 ;;
+esac
+MISE_AUTO_ENV=false MISE_ENV=$other mise bootstrap --only packages --dry-run
+
+karabiner_cli='/Library/Application Support/org.pqrs/Karabiner-Elements/bin/karabiner_cli'
+if [ -x "$karabiner_cli" ]; then
+  "$karabiner_cli" --lint-complex-modifications karabiner/karabiner.json
+fi
