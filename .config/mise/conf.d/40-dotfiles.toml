@@ -24,3 +24,4 @@
 "~/.gitconfig/dotfiles" = { block = "[include]\n\tpath = ~/.dotfiles/git/config\n" }
 "~/.zprofile" = "~/.dotfiles/zsh/profile.zsh"
 "~/.zshrc" = "~/.dotfiles/zsh/zshrc"
+"~/.t3/userdata/settings.json" = "~/.dotfiles/t3/settings.json"

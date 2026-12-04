@@ -1,0 +1,53 @@
+{
+  "providerModelPreferences": {
+    "codex": {
+      "hiddenModels": [
+        "gpt-5.6-luna",
+        "gpt-5.6-terra",
+        "gpt-5.6-sol",
+        "gpt-6-sol",
+        "gpt-6-astra",
+        "gpt-6.1-sol"
+      ],
+      "modelOrder": []
+    },
+    "claudeAgent": {
+      "hiddenModels": [
+        "claude-haiku-4-5",
+        "claude-sonnet-4-6",
+        "claude-sonnet-5",
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-opus-4-7",
+        "claude-opus-4-8",
+        "claude-opus-5",
+        "claude-fable-5",
+        "claude-fable-5-1"
+      ],
+      "modelOrder": []
+    }
+  },
+  "defaultModelSelection": {
+    "instanceId": "codex",
+    "model": "gpt-6.2-sol",
+    "options": [
+      {
+        "id": "reasoningEffort",
+        "value": "medium"
+      },
+      {
+        "id": "serviceTier",
+        "value": "priority"
+      },
+      {
+        "id": "cyberAccessProgram",
+        "value": "standard"
+      }
+    ]
+  },
+  "defaultRuntimeMode": "auto",
+  "projectSettingsFolded": true,
+  "idleCompaction": "onReturn",
+  "workflowsEnabled": true,
+  "promptSuggestionsEnabled": true
+}
