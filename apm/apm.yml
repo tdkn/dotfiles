@@ -1,12 +1,11 @@
 name: tdkn-agents
 version: 0.1.0
-description: Third-party agent skills installed at user scope.
+description: Agent skills and MCP servers installed at user scope.
 
-# Pinned so install never auto-detects and writes outside these two roots.
-# agent-skills -> ~/.agents/skills (read by Codex CLI); claude -> ~/.claude/skills.
 targets:
   - agent-skills
   - claude
+  - codex
 
 dependencies:
   apm:
@@ -38,3 +37,8 @@ dependencies:
     - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-cli#main
     - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-headless#main
     - obsidianmd/obsidian-skills/plugins/obsidian/skills/obsidian-markdown#main
+  mcp:
+    - name: device-mcp
+      registry: false
+      transport: stdio
+      command: /opt/homebrew/bin/device-mcp

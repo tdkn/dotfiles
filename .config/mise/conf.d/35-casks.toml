@@ -21,6 +21,7 @@
 "brew-cask:obsidian" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:ogdesign-eagle" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:orbstack" = { os = "macos", env = "macos-arm64" }
+"brew-cask:proxymanapp/tap/device-mcp" = { os = "macos", env = "macos-arm64" }
 "brew-cask:raindropio" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:setapp" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
 "brew-cask:sf-symbols" = { os = "macos", env = ["macos-arm64", "macos-x64"] }
