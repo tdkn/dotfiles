@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+#MISE description="Replace the t3-workflows skill with the copy for the installed T3 Code release"
+set -euo pipefail
+
+skill=agents/skills/t3-workflows/SKILL.md
+version=$(t3 --version | awk '{print $2}')
+gh api -H 'Accept: application/vnd.github.raw' \
+  "repos/pingdotgg/t3code/contents/skills/t3-workflows/SKILL.md?ref=$version" > "$skill"
+shasum -a 256 "$skill" > tests/t3-workflows-skill.sha256
