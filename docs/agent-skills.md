@@ -40,8 +40,8 @@ mise run skills-install
 
 Review and commit the `apm/apm.lock.yaml` diff.
 
-Dependabot checks these refs weekly and opens pull requests that update the
-lockfile. Rerun the bootstrap after merging an update to install the skills.
+Renovate refreshes the lockfile weekly using the branch refs in the manifest.
+Rerun the bootstrap after merging an update to install the skills.
 
 To update skills to their latest upstream commits manually, use the task below.
 apm shows an update plan and asks for confirmation. The task reinstalls the
