@@ -1,9 +1,10 @@
 lockfile_version: '4'
-generated_at: '2026-12-04T06:59:36.469474+00:00'
+generated_at: '2026-12-04T08:18:45.319809+00:00'
 apm_version: 0.39.4
 manifest_targets:
 - agent-skills
 - claude
+- codex
 dependencies:
 - repo_url: android/skills
   name: android-cli
@@ -4562,3 +4563,34 @@ deployments:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
   content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+- kind: uri
+  target: mcp
+  value: device-mcp
+  runtime: claude
+  scope: user
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:0c05f0078610be55efb8239658f47db8a41ffabed36eb456594b4541a1cb49f7
+- kind: uri
+  target: mcp
+  value: device-mcp
+  runtime: codex
+  scope: user
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:9d75f25c771214800327738101e52714a8c7408e5552a0f945a57bf1647e004a
+mcp_servers:
+- device-mcp
+mcp_configs:
+  device-mcp:
+    name: device-mcp
+    transport: stdio
+    registry: false
+    command: /opt/homebrew/bin/device-mcp
+mcp_target_servers:
+  claude:
+  - device-mcp
+  codex:
+  - device-mcp
