@@ -7,6 +7,7 @@ return {
           explorer = {
             hidden = true,
             ignored = true,
+            exclude = { "**/.DS_Store", "**/node_modules", "**/.git" },
           },
         },
       },
