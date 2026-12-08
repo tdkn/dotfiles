@@ -1,5 +1,6 @@
 [dotfiles]
 "~/.dotfiles" = "~/ghq/github.com/tdkn/dotfiles"
+"~/.agents/hooks/pre-tool-use.mjs" = "~/.dotfiles/agents/hooks/pre-tool-use.mjs"
 # Each local skill directory is linked as a whole; apm installs remain separate.
 "~/.agents/skills/*" = "~/.dotfiles/agents/skills/*"
 # apm refuses a symlinked ~/.apm, so it gets copies of the manifest and lockfile.
@@ -10,6 +11,7 @@
 "~/.claude/settings.json" = "~/.dotfiles/claude/settings.json"
 "~/.claude/skills/*" = "~/.dotfiles/agents/skills/*"
 "~/.codex/AGENTS.md" = "~/.dotfiles/codex/AGENTS.md"
+"~/.codex/hooks.json" = "~/.dotfiles/codex/hooks.json"
 "~/.codex/rules" = "~/.dotfiles/codex/rules"
 "~/.config/ghostty/config.ghostty" = "~/.dotfiles/ghostty/config.ghostty"
 "~/.config/git/ignore" = "~/.dotfiles/git/ignore"
