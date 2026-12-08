@@ -5,4 +5,5 @@ locked_scopes = ["project"]
 dotfiles.root = "~/.dotfiles"
 dotfiles.default_mode = "symlink"
 npm.package_manager = "pnpm"
+task.logs = true
 experimental = true
