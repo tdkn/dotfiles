@@ -48,6 +48,13 @@ mise bootstrap status --missing
 mise doctor
 ```
 
+For periodic updates, run the bootstrap with `--upgrade` to update installed
+packages and tools within their configured version constraints.
+
+```sh
+mise bootstrap --upgrade --yes --force-dotfiles
+```
+
 ## Documentation
 
 - [Setup](docs/setup.md): requirements, Intel Macs, and existing installations.
