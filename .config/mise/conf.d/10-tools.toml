@@ -12,7 +12,6 @@ deno = "latest"
 fd = "latest"
 fzf = "latest"
 gh = "latest"
-ghq = "latest"
 git-filter-repo = "latest"
 "github:SocketDev/sfw-free" = { version = "latest", bin = "sfw" }
 java = "temurin-21"

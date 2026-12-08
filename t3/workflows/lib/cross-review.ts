@@ -126,11 +126,10 @@ export function skipReason(pr, reviewer) {
 
 export function locateRepository(pr) {
   return attempt(async (signal) => {
-    const stdout = await run("ghq", ["list", "--full-path"], signal, { timeout: 15_000 });
-    const suffix = `/github.com/${pr.repository}`;
-    const path = stdout.split("\n").find((line) => line.toLowerCase().endsWith(suffix));
+    const stdout = await gh(["q", "list", "--exact", pr.repository], signal, { timeout: 15_000 });
+    const path = stdout.split("\n")[0];
     if (path) return path;
-    throw new Error(`Clone ${pr.repository} with ghq get and register its folder as a T3 project.`);
+    throw new Error(`Clone ${pr.repository} with gh q get and register its folder as a T3 project.`);
   });
 }
 

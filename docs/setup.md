@@ -28,6 +28,20 @@ The bootstrap applies macOS settings, and some of them require Full Disk
 Access for the terminal app. Grant it under Privacy & Security in System
 Settings before applying.
 
+## GitHub repository picker
+
+Install [gh-q](https://github.com/tdkn/gh-q), the GitHub CLI
+extension that finds, clones, and reuses repositories under `~/ghq`.
+Its README describes the root directory and cache settings.
+
+```sh
+gh extension install tdkn/gh-q
+```
+
+Use `gh q` for interactive selection, `gh q get OWNER/REPO` for
+direct access, and `gh q list` to find existing checkouts offline.
+Upgrade the extension with `gh extension upgrade q`.
+
 ## Intel Macs
 
 Install the Xcode Command Line Tools before the bootstrap. On macOS 13, the

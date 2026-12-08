@@ -21,7 +21,7 @@
 #     --input '{"prUrl": "https://github.com/<owner>/<repo>/pull/<number>"}'
 #
 # Requirements: sign in to both providers, and to `gh` as `reviewer`, whose
-# account holds the pending review. Clone each repository with `ghq get` and
+# account holds the pending review. Clone each repository with `gh q get` and
 # register its folder as a T3 project. Until then, its runs pause, retry after
 # 5, 20, and 80 minutes, and then wait under Needs you for you to resume them.
 # A run stops if you already have a pending review on its pull request, and
