@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-04T08:18:45.319809+00:00'
+generated_at: '2026-12-08T09:16:26.524445+00:00'
 apm_version: 0.39.4
 manifest_targets:
 - agent-skills
@@ -795,6 +795,600 @@ dependencies:
   - path: skills/thermos/LICENSE
     source: thermos/LICENSE
     hash: sha256:702f5f331b56aff0e33d8c7826df5202559f894145eb70355c6477b55b5bb8a0
+- repo_url: emilkowalski/skills
+  name: animate
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/animate
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/animate
+  - .agents/skills/animate/LICENSE
+  - .agents/skills/animate/RECIPES.md
+  - .agents/skills/animate/SKILL.md
+  - .claude/skills/animate
+  - .claude/skills/animate/LICENSE
+  - .claude/skills/animate/RECIPES.md
+  - .claude/skills/animate/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/animate/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/animate/RECIPES.md: sha256:129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9
+    .agents/skills/animate/SKILL.md: sha256:4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585
+    .claude/skills/animate/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/animate/RECIPES.md: sha256:129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9
+    .claude/skills/animate/SKILL.md: sha256:4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585
+  content_hash: sha256:1b0ae8f6977daaa327965fd09dbb5c8a5533ee9b31cd298953c0d666726e21b8
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: animate-expo
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/animate-expo
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/animate-expo
+  - .agents/skills/animate-expo/LICENSE
+  - .agents/skills/animate-expo/RECIPES.md
+  - .agents/skills/animate-expo/SKILL.md
+  - .claude/skills/animate-expo
+  - .claude/skills/animate-expo/LICENSE
+  - .claude/skills/animate-expo/RECIPES.md
+  - .claude/skills/animate-expo/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/animate-expo/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/animate-expo/RECIPES.md: sha256:31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56
+    .agents/skills/animate-expo/SKILL.md: sha256:67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d
+    .claude/skills/animate-expo/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/animate-expo/RECIPES.md: sha256:31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56
+    .claude/skills/animate-expo/SKILL.md: sha256:67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d
+  content_hash: sha256:9940e26e8652ad0aa935c24204fa1285120e350cc557f3e3deb8400fa8f5cc6d
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: animation-performance
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/animation-performance
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/animation-performance
+  - .agents/skills/animation-performance/LICENSE
+  - .agents/skills/animation-performance/SKILL.md
+  - .claude/skills/animation-performance
+  - .claude/skills/animation-performance/LICENSE
+  - .claude/skills/animation-performance/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/animation-performance/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/animation-performance/SKILL.md: sha256:6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80
+    .claude/skills/animation-performance/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/animation-performance/SKILL.md: sha256:6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80
+  content_hash: sha256:9e224c95167bef91c488dc7504a930e3e0768a98ee760b615dc0e3412c24b0ca
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: animation-vocabulary
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/animation-vocabulary
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/animation-vocabulary
+  - .agents/skills/animation-vocabulary/LICENSE
+  - .agents/skills/animation-vocabulary/SKILL.md
+  - .claude/skills/animation-vocabulary
+  - .claude/skills/animation-vocabulary/LICENSE
+  - .claude/skills/animation-vocabulary/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/animation-vocabulary/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/animation-vocabulary/SKILL.md: sha256:42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b
+    .claude/skills/animation-vocabulary/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/animation-vocabulary/SKILL.md: sha256:42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b
+  content_hash: sha256:f1723ec7b83107ec55780a28556f75f2c3b336359d4b43caaac385ad8f8cb609
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: apple-design
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/apple-design
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/apple-design
+  - .agents/skills/apple-design/LICENSE
+  - .agents/skills/apple-design/SKILL.md
+  - .claude/skills/apple-design
+  - .claude/skills/apple-design/LICENSE
+  - .claude/skills/apple-design/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/apple-design/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/apple-design/SKILL.md: sha256:7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946
+    .claude/skills/apple-design/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/apple-design/SKILL.md: sha256:7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946
+  content_hash: sha256:aadc62910451602ac7a6ffbb4c998c8843d2d7daf2742575ed687b17731c8511
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: ask-emil
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/ask-emil
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/ask-emil
+  - .agents/skills/ask-emil/LICENSE
+  - .agents/skills/ask-emil/SKILL.md
+  - .claude/skills/ask-emil
+  - .claude/skills/ask-emil/LICENSE
+  - .claude/skills/ask-emil/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/ask-emil/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/ask-emil/SKILL.md: sha256:28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c
+    .claude/skills/ask-emil/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/ask-emil/SKILL.md: sha256:28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c
+  content_hash: sha256:b8fe9d93157e3af5d0aec7bb40974d9d3992cea60378ada8bf7dd61b52e58e14
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: ask-sonner
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/ask-sonner
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/ask-sonner
+  - .agents/skills/ask-sonner/API.md
+  - .agents/skills/ask-sonner/LICENSE
+  - .agents/skills/ask-sonner/SKILL.md
+  - .claude/skills/ask-sonner
+  - .claude/skills/ask-sonner/API.md
+  - .claude/skills/ask-sonner/LICENSE
+  - .claude/skills/ask-sonner/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/ask-sonner/API.md: sha256:0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593
+    .agents/skills/ask-sonner/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/ask-sonner/SKILL.md: sha256:4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46
+    .claude/skills/ask-sonner/API.md: sha256:0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593
+    .claude/skills/ask-sonner/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/ask-sonner/SKILL.md: sha256:4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46
+  content_hash: sha256:1ebb2ef5b08092b205b55995efdc0921b310d76d174765c63728d21b37e5a687
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: break-ui
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/break-ui
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/break-ui
+  - .agents/skills/break-ui/CATALOG.md
+  - .agents/skills/break-ui/LICENSE
+  - .agents/skills/break-ui/SKILL.md
+  - .claude/skills/break-ui
+  - .claude/skills/break-ui/CATALOG.md
+  - .claude/skills/break-ui/LICENSE
+  - .claude/skills/break-ui/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/break-ui/CATALOG.md: sha256:80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360
+    .agents/skills/break-ui/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/break-ui/SKILL.md: sha256:fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18
+    .claude/skills/break-ui/CATALOG.md: sha256:80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360
+    .claude/skills/break-ui/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/break-ui/SKILL.md: sha256:fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18
+  content_hash: sha256:d261f744b18851746dc74bf804c0d9feaef1c5d4948d21211f485031c1d2db62
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: choreograph
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/choreograph
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/choreograph
+  - .agents/skills/choreograph/LICENSE
+  - .agents/skills/choreograph/RECIPES.md
+  - .agents/skills/choreograph/SKILL.md
+  - .claude/skills/choreograph
+  - .claude/skills/choreograph/LICENSE
+  - .claude/skills/choreograph/RECIPES.md
+  - .claude/skills/choreograph/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/choreograph/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/choreograph/RECIPES.md: sha256:c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf
+    .agents/skills/choreograph/SKILL.md: sha256:0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478
+    .claude/skills/choreograph/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/choreograph/RECIPES.md: sha256:c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf
+    .claude/skills/choreograph/SKILL.md: sha256:0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478
+  content_hash: sha256:71e076e5dde602092849058e348f1dc678ebdbe6c658130d44a2fa48ae9d7d6d
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: emil-design-eng
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/emil-design-eng
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/emil-design-eng
+  - .agents/skills/emil-design-eng/LICENSE
+  - .agents/skills/emil-design-eng/SKILL.md
+  - .claude/skills/emil-design-eng
+  - .claude/skills/emil-design-eng/LICENSE
+  - .claude/skills/emil-design-eng/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/emil-design-eng/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/emil-design-eng/SKILL.md: sha256:cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6
+    .claude/skills/emil-design-eng/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/emil-design-eng/SKILL.md: sha256:cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6
+  content_hash: sha256:9bf0a1025cc458740ff58599e860c5093a235672d6cb77ac893bff20371afa03
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: find-animation-opportunities
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/find-animation-opportunities
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/find-animation-opportunities
+  - .agents/skills/find-animation-opportunities/LICENSE
+  - .agents/skills/find-animation-opportunities/SKILL.md
+  - .claude/skills/find-animation-opportunities
+  - .claude/skills/find-animation-opportunities/LICENSE
+  - .claude/skills/find-animation-opportunities/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/find-animation-opportunities/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/find-animation-opportunities/SKILL.md: sha256:331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4
+    .claude/skills/find-animation-opportunities/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/find-animation-opportunities/SKILL.md: sha256:331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4
+  content_hash: sha256:cc612c4d8033e34c31f3eebfbe2746fb096158aa026810eaf74f1cb908f599d4
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: fix-layout-shift
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/fix-layout-shift
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/fix-layout-shift
+  - .agents/skills/fix-layout-shift/CATALOG.md
+  - .agents/skills/fix-layout-shift/LICENSE
+  - .agents/skills/fix-layout-shift/SKILL.md
+  - .agents/skills/fix-layout-shift/Untitled
+  - .agents/skills/fix-layout-shift/scripts/shifts.cjs
+  - .claude/skills/fix-layout-shift
+  - .claude/skills/fix-layout-shift/CATALOG.md
+  - .claude/skills/fix-layout-shift/LICENSE
+  - .claude/skills/fix-layout-shift/SKILL.md
+  - .claude/skills/fix-layout-shift/Untitled
+  - .claude/skills/fix-layout-shift/scripts/shifts.cjs
+  deployed_file_hashes:
+    .agents/skills/fix-layout-shift/CATALOG.md: sha256:f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05
+    .agents/skills/fix-layout-shift/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/fix-layout-shift/SKILL.md: sha256:939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad
+    .agents/skills/fix-layout-shift/Untitled: sha256:3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb
+    .agents/skills/fix-layout-shift/scripts/shifts.cjs: sha256:f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187
+    .claude/skills/fix-layout-shift/CATALOG.md: sha256:f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05
+    .claude/skills/fix-layout-shift/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/fix-layout-shift/SKILL.md: sha256:939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad
+    .claude/skills/fix-layout-shift/Untitled: sha256:3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb
+    .claude/skills/fix-layout-shift/scripts/shifts.cjs: sha256:f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187
+  content_hash: sha256:39523dcaa2db0ad0d7d28a74f33af6a39ce1922b99459c1dc21082fb5be25f1c
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: gestures
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/gestures
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/gestures
+  - .agents/skills/gestures/LICENSE
+  - .agents/skills/gestures/SKILL.md
+  - .claude/skills/gestures
+  - .claude/skills/gestures/LICENSE
+  - .claude/skills/gestures/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/gestures/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/gestures/SKILL.md: sha256:a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f
+    .claude/skills/gestures/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/gestures/SKILL.md: sha256:a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f
+  content_hash: sha256:b4611e8242756f86e50cfbcf1dc7e933a71d0f9f89512f06a6ec7ede8b463408
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: improve-animations
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/improve-animations
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/improve-animations
+  - .agents/skills/improve-animations/AUDIT.md
+  - .agents/skills/improve-animations/LICENSE
+  - .agents/skills/improve-animations/PLAN-TEMPLATE.md
+  - .agents/skills/improve-animations/SKILL.md
+  - .claude/skills/improve-animations
+  - .claude/skills/improve-animations/AUDIT.md
+  - .claude/skills/improve-animations/LICENSE
+  - .claude/skills/improve-animations/PLAN-TEMPLATE.md
+  - .claude/skills/improve-animations/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/improve-animations/AUDIT.md: sha256:90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524
+    .agents/skills/improve-animations/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/improve-animations/PLAN-TEMPLATE.md: sha256:e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844
+    .agents/skills/improve-animations/SKILL.md: sha256:632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6
+    .claude/skills/improve-animations/AUDIT.md: sha256:90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524
+    .claude/skills/improve-animations/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/improve-animations/PLAN-TEMPLATE.md: sha256:e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844
+    .claude/skills/improve-animations/SKILL.md: sha256:632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6
+  content_hash: sha256:1c8ef11a4089f5204c18beb5300131c4c17efcc562db67e7189ee821be8b0113
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: learn-taste
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/learn-taste
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/learn-taste
+  - .agents/skills/learn-taste/LICENSE
+  - .agents/skills/learn-taste/SKILL.md
+  - .claude/skills/learn-taste
+  - .claude/skills/learn-taste/LICENSE
+  - .claude/skills/learn-taste/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/learn-taste/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/learn-taste/SKILL.md: sha256:d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e
+    .claude/skills/learn-taste/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/learn-taste/SKILL.md: sha256:d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e
+  content_hash: sha256:4faa66106ba5039312f4bc1eeb7c191208842560e52f4db92a5542564c080b3b
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: mobile-native
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/mobile-native
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/mobile-native
+  - .agents/skills/mobile-native/LICENSE
+  - .agents/skills/mobile-native/SKILL.md
+  - .claude/skills/mobile-native
+  - .claude/skills/mobile-native/LICENSE
+  - .claude/skills/mobile-native/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/mobile-native/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/mobile-native/SKILL.md: sha256:705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968
+    .claude/skills/mobile-native/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/mobile-native/SKILL.md: sha256:705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968
+  content_hash: sha256:248b663b8b998d93d93b149b8fae24550484121aae6b5d97122387113a6e83ad
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: pick-ui-library
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/pick-ui-library
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/pick-ui-library
+  - .agents/skills/pick-ui-library/LICENSE
+  - .agents/skills/pick-ui-library/SKILL.md
+  - .claude/skills/pick-ui-library
+  - .claude/skills/pick-ui-library/LICENSE
+  - .claude/skills/pick-ui-library/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/pick-ui-library/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/pick-ui-library/SKILL.md: sha256:23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d
+    .claude/skills/pick-ui-library/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/pick-ui-library/SKILL.md: sha256:23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d
+  content_hash: sha256:12ffdf0ed981d4b64ac2c846848ef46a3e0a75115fa329c4af3fa02eed789b2d
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: prototype
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/prototype
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/prototype
+  - .agents/skills/prototype/LICENSE
+  - .agents/skills/prototype/PICKER.md
+  - .agents/skills/prototype/SKILL.md
+  - .claude/skills/prototype
+  - .claude/skills/prototype/LICENSE
+  - .claude/skills/prototype/PICKER.md
+  - .claude/skills/prototype/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/prototype/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/prototype/PICKER.md: sha256:6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d
+    .agents/skills/prototype/SKILL.md: sha256:30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0
+    .claude/skills/prototype/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/prototype/PICKER.md: sha256:6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d
+    .claude/skills/prototype/SKILL.md: sha256:30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0
+  content_hash: sha256:86035c5e4e6d36605cd8188544a7cd9f60365fdb1ec632118ed0326ff2b01c22
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: remove-animations
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/remove-animations
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/remove-animations
+  - .agents/skills/remove-animations/LICENSE
+  - .agents/skills/remove-animations/SKILL.md
+  - .claude/skills/remove-animations
+  - .claude/skills/remove-animations/LICENSE
+  - .claude/skills/remove-animations/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/remove-animations/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/remove-animations/SKILL.md: sha256:228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408
+    .claude/skills/remove-animations/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/remove-animations/SKILL.md: sha256:228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408
+  content_hash: sha256:f10283439dfd3491df9a3c4b47ee6b79b70bf16d1ee1322e7c9a6983ffbc991c
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: review-animations
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/review-animations
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/review-animations
+  - .agents/skills/review-animations/LICENSE
+  - .agents/skills/review-animations/SKILL.md
+  - .agents/skills/review-animations/STANDARDS.md
+  - .claude/skills/review-animations
+  - .claude/skills/review-animations/LICENSE
+  - .claude/skills/review-animations/SKILL.md
+  - .claude/skills/review-animations/STANDARDS.md
+  deployed_file_hashes:
+    .agents/skills/review-animations/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/review-animations/SKILL.md: sha256:9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188
+    .agents/skills/review-animations/STANDARDS.md: sha256:2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e
+    .claude/skills/review-animations/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/review-animations/SKILL.md: sha256:9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188
+    .claude/skills/review-animations/STANDARDS.md: sha256:2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e
+  content_hash: sha256:545600f9197bbbbfcb89e920642bed4a24f81883a3730f14865393f5713f33ab
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- repo_url: emilkowalski/skills
+  name: write-swift
+  host: github.com
+  resolved_commit: f2a50de0df80919bea4a498af1c7d2b38bce5ebf
+  resolved_ref: main
+  version: unknown
+  virtual_path: skills/write-swift
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/write-swift
+  - .agents/skills/write-swift/LICENSE
+  - .agents/skills/write-swift/SKILL.md
+  - .claude/skills/write-swift
+  - .claude/skills/write-swift/LICENSE
+  - .claude/skills/write-swift/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/write-swift/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .agents/skills/write-swift/SKILL.md: sha256:ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2
+    .claude/skills/write-swift/LICENSE: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+    .claude/skills/write-swift/SKILL.md: sha256:ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2
+  content_hash: sha256:8a0fda734b978e197ca707d54639ac6ac0dd2a0b16d8b433a4947356292c984a
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
 - repo_url: github/awesome-copilot
   name: create-agentsmd
   host: github.com
@@ -1622,6 +2216,222 @@ deployments:
   content_hash: sha256:e1e3bb74f74f79ddd0ba45c1af71fba546febd053a69d0a6ff54de162635b190
 - kind: project-relative
   target: agent-skills
+  value: .agents/skills/animate
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate-expo
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate-expo/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate-expo/RECIPES.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: sha256:31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate-expo/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: sha256:67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate/RECIPES.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: sha256:129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animate/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: sha256:4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animation-performance
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-performance
+  active_owner: emilkowalski/skills/skills/animation-performance
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animation-performance/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-performance
+  active_owner: emilkowalski/skills/skills/animation-performance
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animation-performance/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-performance
+  active_owner: emilkowalski/skills/skills/animation-performance
+  content_hash: sha256:6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animation-vocabulary
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-vocabulary
+  active_owner: emilkowalski/skills/skills/animation-vocabulary
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animation-vocabulary/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-vocabulary
+  active_owner: emilkowalski/skills/skills/animation-vocabulary
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/animation-vocabulary/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-vocabulary
+  active_owner: emilkowalski/skills/skills/animation-vocabulary
+  content_hash: sha256:42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apple-design
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/apple-design
+  active_owner: emilkowalski/skills/skills/apple-design
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apple-design/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/apple-design
+  active_owner: emilkowalski/skills/skills/apple-design
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apple-design/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/apple-design
+  active_owner: emilkowalski/skills/skills/apple-design
+  content_hash: sha256:7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-emil
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-emil
+  active_owner: emilkowalski/skills/skills/ask-emil
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-emil/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-emil
+  active_owner: emilkowalski/skills/skills/ask-emil
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-emil/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-emil
+  active_owner: emilkowalski/skills/skills/ask-emil
+  content_hash: sha256:28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-sonner
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-sonner/API.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: sha256:0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-sonner/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/ask-sonner/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: sha256:4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46
+- kind: project-relative
+  target: agent-skills
   value: .agents/skills/ast-grep
   runtime: null
   scope: user
@@ -1647,6 +2457,78 @@ deployments:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
   content_hash: sha256:9f6d2ba2f2dbde059f61f426c262abe943f548984496962c43c7cc6e44813ad6
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/break-ui
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/break-ui/CATALOG.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: sha256:80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/break-ui/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/break-ui/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: sha256:fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/choreograph
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/choreograph/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/choreograph/RECIPES.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: sha256:c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/choreograph/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: sha256:0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/create-agentsmd
@@ -1730,6 +2612,114 @@ deployments:
   content_hash: sha256:4ca04cb6a5330b96e51410bc815f878b4ca642fba46fe5e1ad724c94e04d6eb8
 - kind: project-relative
   target: agent-skills
+  value: .agents/skills/emil-design-eng
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/emil-design-eng
+  active_owner: emilkowalski/skills/skills/emil-design-eng
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/emil-design-eng/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/emil-design-eng
+  active_owner: emilkowalski/skills/skills/emil-design-eng
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/emil-design-eng/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/emil-design-eng
+  active_owner: emilkowalski/skills/skills/emil-design-eng
+  content_hash: sha256:cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/find-animation-opportunities
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/find-animation-opportunities
+  active_owner: emilkowalski/skills/skills/find-animation-opportunities
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/find-animation-opportunities/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/find-animation-opportunities
+  active_owner: emilkowalski/skills/skills/find-animation-opportunities
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/find-animation-opportunities/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/find-animation-opportunities
+  active_owner: emilkowalski/skills/skills/find-animation-opportunities
+  content_hash: sha256:331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fix-layout-shift
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fix-layout-shift/CATALOG.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fix-layout-shift/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fix-layout-shift/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fix-layout-shift/Untitled
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/fix-layout-shift/scripts/shifts.cjs
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187
+- kind: project-relative
+  target: agent-skills
   value: .agents/skills/frontend-design
   runtime: null
   scope: user
@@ -1755,6 +2745,33 @@ deployments:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
   content_hash: sha256:d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/gestures
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/gestures
+  active_owner: emilkowalski/skills/skills/gestures
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/gestures/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/gestures
+  active_owner: emilkowalski/skills/skills/gestures
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/gestures/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/gestures
+  active_owner: emilkowalski/skills/skills/gestures
+  content_hash: sha256:a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/grill-me
@@ -1836,6 +2853,51 @@ deployments:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
   content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-animations
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-animations/AUDIT.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-animations/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-animations/PLAN-TEMPLATE.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/improve-animations/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/improve/LICENSE.md
@@ -1946,6 +3008,33 @@ deployments:
   content_hash: sha256:252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a
 - kind: project-relative
   target: agent-skills
+  value: .agents/skills/learn-taste
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/learn-taste
+  active_owner: emilkowalski/skills/skills/learn-taste
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/learn-taste/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/learn-taste
+  active_owner: emilkowalski/skills/skills/learn-taste
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/learn-taste/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/learn-taste
+  active_owner: emilkowalski/skills/skills/learn-taste
+  content_hash: sha256:d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e
+- kind: project-relative
+  target: agent-skills
   value: .agents/skills/migrate-xml-views-to-jetpack-compose
   runtime: null
   scope: user
@@ -2034,6 +3123,33 @@ deployments:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   content_hash: sha256:4bcd207629d430cedfc66db4a6b6ec5de17586a1cd243c51f875e53f66e24e03
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/mobile-native
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/mobile-native
+  active_owner: emilkowalski/skills/skills/mobile-native
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/mobile-native/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/mobile-native
+  active_owner: emilkowalski/skills/skills/mobile-native
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/mobile-native/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/mobile-native
+  active_owner: emilkowalski/skills/skills/mobile-native
+  content_hash: sha256:705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/navigation-3
@@ -2450,6 +3566,33 @@ deployments:
   content_hash: sha256:f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c
 - kind: project-relative
   target: agent-skills
+  value: .agents/skills/pick-ui-library
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/pick-ui-library
+  active_owner: emilkowalski/skills/skills/pick-ui-library
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pick-ui-library/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/pick-ui-library
+  active_owner: emilkowalski/skills/skills/pick-ui-library
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/pick-ui-library/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/pick-ui-library
+  active_owner: emilkowalski/skills/skills/pick-ui-library
+  content_hash: sha256:23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d
+- kind: project-relative
+  target: agent-skills
   value: .agents/skills/play-policy-insights
   runtime: null
   scope: user
@@ -2594,6 +3737,42 @@ deployments:
   content_hash: sha256:766140144502ff1f3f84749df2fc93f634da0b9aa3160054eae8f5f922f5e467
 - kind: project-relative
   target: agent-skills
+  value: .agents/skills/prototype
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/PICKER.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: sha256:6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/prototype/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: sha256:30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0
+- kind: project-relative
+  target: agent-skills
   value: .agents/skills/r8-analyzer
   runtime: null
   scope: user
@@ -2691,6 +3870,69 @@ deployments:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
   content_hash: sha256:37f0f038d7870c71b8d3cdd5b9b9361d79bde265e2754e3ffd511f53107a2e1a
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/remove-animations
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/remove-animations
+  active_owner: emilkowalski/skills/skills/remove-animations
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/remove-animations/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/remove-animations
+  active_owner: emilkowalski/skills/skills/remove-animations
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/remove-animations/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/remove-animations
+  active_owner: emilkowalski/skills/skills/remove-animations
+  content_hash: sha256:228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/review-animations
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/review-animations/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/review-animations/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: sha256:9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/review-animations/STANDARDS.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: sha256:2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/show-me
@@ -2898,6 +4140,33 @@ deployments:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
   content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/write-swift
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/write-swift
+  active_owner: emilkowalski/skills/skills/write-swift
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/write-swift/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/write-swift
+  active_owner: emilkowalski/skills/skills/write-swift
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/write-swift/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/write-swift
+  active_owner: emilkowalski/skills/skills/write-swift
+  content_hash: sha256:ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2
 - kind: project-relative
   target: claude
   value: .claude/skills/adaptive
@@ -3368,6 +4637,222 @@ deployments:
   content_hash: sha256:e1e3bb74f74f79ddd0ba45c1af71fba546febd053a69d0a6ff54de162635b190
 - kind: project-relative
   target: claude
+  value: .claude/skills/animate
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate-expo
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate-expo/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate-expo/RECIPES.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: sha256:31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate-expo/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate-expo
+  active_owner: emilkowalski/skills/skills/animate-expo
+  content_hash: sha256:67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate/RECIPES.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: sha256:129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animate/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animate
+  active_owner: emilkowalski/skills/skills/animate
+  content_hash: sha256:4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animation-performance
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-performance
+  active_owner: emilkowalski/skills/skills/animation-performance
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animation-performance/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-performance
+  active_owner: emilkowalski/skills/skills/animation-performance
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animation-performance/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-performance
+  active_owner: emilkowalski/skills/skills/animation-performance
+  content_hash: sha256:6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animation-vocabulary
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-vocabulary
+  active_owner: emilkowalski/skills/skills/animation-vocabulary
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animation-vocabulary/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-vocabulary
+  active_owner: emilkowalski/skills/skills/animation-vocabulary
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/animation-vocabulary/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/animation-vocabulary
+  active_owner: emilkowalski/skills/skills/animation-vocabulary
+  content_hash: sha256:42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/apple-design
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/apple-design
+  active_owner: emilkowalski/skills/skills/apple-design
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/apple-design/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/apple-design
+  active_owner: emilkowalski/skills/skills/apple-design
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/apple-design/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/apple-design
+  active_owner: emilkowalski/skills/skills/apple-design
+  content_hash: sha256:7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-emil
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-emil
+  active_owner: emilkowalski/skills/skills/ask-emil
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-emil/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-emil
+  active_owner: emilkowalski/skills/skills/ask-emil
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-emil/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-emil
+  active_owner: emilkowalski/skills/skills/ask-emil
+  content_hash: sha256:28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-sonner
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-sonner/API.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: sha256:0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-sonner/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/ask-sonner/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/ask-sonner
+  active_owner: emilkowalski/skills/skills/ask-sonner
+  content_hash: sha256:4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46
+- kind: project-relative
+  target: claude
   value: .claude/skills/ast-grep
   runtime: null
   scope: user
@@ -3393,6 +4878,78 @@ deployments:
   - ast-grep/agent-skill/ast-grep/skills/ast-grep
   active_owner: ast-grep/agent-skill/ast-grep/skills/ast-grep
   content_hash: sha256:9f6d2ba2f2dbde059f61f426c262abe943f548984496962c43c7cc6e44813ad6
+- kind: project-relative
+  target: claude
+  value: .claude/skills/break-ui
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/break-ui/CATALOG.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: sha256:80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360
+- kind: project-relative
+  target: claude
+  value: .claude/skills/break-ui/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/break-ui/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/break-ui
+  active_owner: emilkowalski/skills/skills/break-ui
+  content_hash: sha256:fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18
+- kind: project-relative
+  target: claude
+  value: .claude/skills/choreograph
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/choreograph/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/choreograph/RECIPES.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: sha256:c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf
+- kind: project-relative
+  target: claude
+  value: .claude/skills/choreograph/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/choreograph
+  active_owner: emilkowalski/skills/skills/choreograph
+  content_hash: sha256:0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478
 - kind: project-relative
   target: claude
   value: .claude/skills/create-agentsmd
@@ -3476,6 +5033,114 @@ deployments:
   content_hash: sha256:4ca04cb6a5330b96e51410bc815f878b4ca642fba46fe5e1ad724c94e04d6eb8
 - kind: project-relative
   target: claude
+  value: .claude/skills/emil-design-eng
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/emil-design-eng
+  active_owner: emilkowalski/skills/skills/emil-design-eng
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/emil-design-eng/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/emil-design-eng
+  active_owner: emilkowalski/skills/skills/emil-design-eng
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/emil-design-eng/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/emil-design-eng
+  active_owner: emilkowalski/skills/skills/emil-design-eng
+  content_hash: sha256:cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6
+- kind: project-relative
+  target: claude
+  value: .claude/skills/find-animation-opportunities
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/find-animation-opportunities
+  active_owner: emilkowalski/skills/skills/find-animation-opportunities
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/find-animation-opportunities/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/find-animation-opportunities
+  active_owner: emilkowalski/skills/skills/find-animation-opportunities
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/find-animation-opportunities/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/find-animation-opportunities
+  active_owner: emilkowalski/skills/skills/find-animation-opportunities
+  content_hash: sha256:331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4
+- kind: project-relative
+  target: claude
+  value: .claude/skills/fix-layout-shift
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/fix-layout-shift/CATALOG.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05
+- kind: project-relative
+  target: claude
+  value: .claude/skills/fix-layout-shift/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/fix-layout-shift/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad
+- kind: project-relative
+  target: claude
+  value: .claude/skills/fix-layout-shift/Untitled
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb
+- kind: project-relative
+  target: claude
+  value: .claude/skills/fix-layout-shift/scripts/shifts.cjs
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/fix-layout-shift
+  active_owner: emilkowalski/skills/skills/fix-layout-shift
+  content_hash: sha256:f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187
+- kind: project-relative
+  target: claude
   value: .claude/skills/frontend-design
   runtime: null
   scope: user
@@ -3501,6 +5166,33 @@ deployments:
   - anthropics/skills/skills/frontend-design
   active_owner: anthropics/skills/skills/frontend-design
   content_hash: sha256:d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3
+- kind: project-relative
+  target: claude
+  value: .claude/skills/gestures
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/gestures
+  active_owner: emilkowalski/skills/skills/gestures
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/gestures/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/gestures
+  active_owner: emilkowalski/skills/skills/gestures
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/gestures/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/gestures
+  active_owner: emilkowalski/skills/skills/gestures
+  content_hash: sha256:a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f
 - kind: project-relative
   target: claude
   value: .claude/skills/grill-me
@@ -3582,6 +5274,51 @@ deployments:
   - shadcn/improve/skills/improve
   active_owner: shadcn/improve/skills/improve
   content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/improve-animations
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/improve-animations/AUDIT.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524
+- kind: project-relative
+  target: claude
+  value: .claude/skills/improve-animations/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/improve-animations/PLAN-TEMPLATE.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844
+- kind: project-relative
+  target: claude
+  value: .claude/skills/improve-animations/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/improve-animations
+  active_owner: emilkowalski/skills/skills/improve-animations
+  content_hash: sha256:632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6
 - kind: project-relative
   target: claude
   value: .claude/skills/improve/LICENSE.md
@@ -3692,6 +5429,33 @@ deployments:
   content_hash: sha256:252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a
 - kind: project-relative
   target: claude
+  value: .claude/skills/learn-taste
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/learn-taste
+  active_owner: emilkowalski/skills/skills/learn-taste
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/learn-taste/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/learn-taste
+  active_owner: emilkowalski/skills/skills/learn-taste
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/learn-taste/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/learn-taste
+  active_owner: emilkowalski/skills/skills/learn-taste
+  content_hash: sha256:d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e
+- kind: project-relative
+  target: claude
   value: .claude/skills/migrate-xml-views-to-jetpack-compose
   runtime: null
   scope: user
@@ -3780,6 +5544,33 @@ deployments:
   - android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   active_owner: android/skills/jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
   content_hash: sha256:4bcd207629d430cedfc66db4a6b6ec5de17586a1cd243c51f875e53f66e24e03
+- kind: project-relative
+  target: claude
+  value: .claude/skills/mobile-native
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/mobile-native
+  active_owner: emilkowalski/skills/skills/mobile-native
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/mobile-native/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/mobile-native
+  active_owner: emilkowalski/skills/skills/mobile-native
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/mobile-native/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/mobile-native
+  active_owner: emilkowalski/skills/skills/mobile-native
+  content_hash: sha256:705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968
 - kind: project-relative
   target: claude
   value: .claude/skills/navigation-3
@@ -4196,6 +5987,33 @@ deployments:
   content_hash: sha256:f2d01b096a1c981a675e86b6a8c46bab271b278497646d465467b8120043b87c
 - kind: project-relative
   target: claude
+  value: .claude/skills/pick-ui-library
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/pick-ui-library
+  active_owner: emilkowalski/skills/skills/pick-ui-library
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/pick-ui-library/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/pick-ui-library
+  active_owner: emilkowalski/skills/skills/pick-ui-library
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/pick-ui-library/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/pick-ui-library
+  active_owner: emilkowalski/skills/skills/pick-ui-library
+  content_hash: sha256:23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d
+- kind: project-relative
+  target: claude
   value: .claude/skills/play-policy-insights
   runtime: null
   scope: user
@@ -4340,6 +6158,42 @@ deployments:
   content_hash: sha256:766140144502ff1f3f84749df2fc93f634da0b9aa3160054eae8f5f922f5e467
 - kind: project-relative
   target: claude
+  value: .claude/skills/prototype
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prototype/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prototype/PICKER.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: sha256:6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d
+- kind: project-relative
+  target: claude
+  value: .claude/skills/prototype/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/prototype
+  active_owner: emilkowalski/skills/skills/prototype
+  content_hash: sha256:30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0
+- kind: project-relative
+  target: claude
   value: .claude/skills/r8-analyzer
   runtime: null
   scope: user
@@ -4437,6 +6291,69 @@ deployments:
   - android/skills/performance/r8-analyzer
   active_owner: android/skills/performance/r8-analyzer
   content_hash: sha256:37f0f038d7870c71b8d3cdd5b9b9361d79bde265e2754e3ffd511f53107a2e1a
+- kind: project-relative
+  target: claude
+  value: .claude/skills/remove-animations
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/remove-animations
+  active_owner: emilkowalski/skills/skills/remove-animations
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/remove-animations/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/remove-animations
+  active_owner: emilkowalski/skills/skills/remove-animations
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/remove-animations/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/remove-animations
+  active_owner: emilkowalski/skills/skills/remove-animations
+  content_hash: sha256:228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408
+- kind: project-relative
+  target: claude
+  value: .claude/skills/review-animations
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/review-animations/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/review-animations/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: sha256:9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188
+- kind: project-relative
+  target: claude
+  value: .claude/skills/review-animations/STANDARDS.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/review-animations
+  active_owner: emilkowalski/skills/skills/review-animations
+  content_hash: sha256:2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e
 - kind: project-relative
   target: claude
   value: .claude/skills/show-me
@@ -4563,6 +6480,33 @@ deployments:
   - cursor/plugins/pstack/skills/unslop
   active_owner: cursor/plugins/pstack/skills/unslop
   content_hash: sha256:2b823fd069e031c1420180be8e0d4f5e2fd25bf2c428049e5c835c59a489b5e0
+- kind: project-relative
+  target: claude
+  value: .claude/skills/write-swift
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/write-swift
+  active_owner: emilkowalski/skills/skills/write-swift
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/write-swift/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/write-swift
+  active_owner: emilkowalski/skills/skills/write-swift
+  content_hash: sha256:4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/write-swift/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - emilkowalski/skills/skills/write-swift
+  active_owner: emilkowalski/skills/skills/write-swift
+  content_hash: sha256:ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2
 - kind: uri
   target: mcp
   value: device-mcp
