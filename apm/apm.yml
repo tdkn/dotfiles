@@ -11,6 +11,27 @@ dependencies:
   apm:
     - anthropics/skills/skills/frontend-design#main
     - ast-grep/agent-skill/ast-grep/skills/ast-grep#main
+    - emilkowalski/skills/skills/animate#main
+    - emilkowalski/skills/skills/animate-expo#main
+    - emilkowalski/skills/skills/animation-performance#main
+    - emilkowalski/skills/skills/animation-vocabulary#main
+    - emilkowalski/skills/skills/apple-design#main
+    - emilkowalski/skills/skills/ask-emil#main
+    - emilkowalski/skills/skills/ask-sonner#main
+    - emilkowalski/skills/skills/break-ui#main
+    - emilkowalski/skills/skills/choreograph#main
+    - emilkowalski/skills/skills/emil-design-eng#main
+    - emilkowalski/skills/skills/find-animation-opportunities#main
+    - emilkowalski/skills/skills/fix-layout-shift#main
+    - emilkowalski/skills/skills/gestures#main
+    - emilkowalski/skills/skills/improve-animations#main
+    - emilkowalski/skills/skills/learn-taste#main
+    - emilkowalski/skills/skills/mobile-native#main
+    - emilkowalski/skills/skills/pick-ui-library#main
+    - emilkowalski/skills/skills/prototype#main
+    - emilkowalski/skills/skills/remove-animations#main
+    - emilkowalski/skills/skills/review-animations#main
+    - emilkowalski/skills/skills/write-swift#main
     - github/awesome-copilot/skills/create-agentsmd#main
     - humanlayer/skills/plugins/show-me/skills/show-me#main
     - mattpocock/skills/skills/productivity/grill-me#main
