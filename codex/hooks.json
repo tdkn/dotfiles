@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|mcp__t3_code__(comment_on_issue|create_issue|pull_request_(create|respond|review|update))|mcp__codex_apps__github__(add|create|reply|update)_.*(issue|pull_request|review).*)$",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Checking Python/pip commands and Copilot mentions",
+            "command": "node \"$HOME\"/.agents/hooks/pre-tool-use.mjs"
+          }
+        ]
+      }
+    ]
+  }
+}

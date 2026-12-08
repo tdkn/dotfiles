@@ -1,6 +1,5 @@
-// Claude Code runs this before each tool call that claude/settings.json matches.
-// Exit code 2 cancels the call and returns stderr to the model. Any other
-// failure is reported to the user and the call still runs.
+// Claude Code and Codex both treat exit code 2 as a PreToolUse denial
+// and return stderr to the model as the reason.
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 
