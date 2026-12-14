@@ -37,5 +37,6 @@
   "theme": "auto",
   "remoteControlAtStartup": true,
   "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true
+  "agentPushNotifEnabled": true,
+  "disableDeepLinkRegistration": "disable"
 }
