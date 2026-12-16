@@ -1,5 +1,5 @@
 [tools]
-betterleaks = "2.0.0-rc.11"
+betterleaks = "v2.0.3"
 hk = "2.15.0"
 
 [tasks.install-hooks]
