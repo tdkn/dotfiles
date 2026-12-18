@@ -66,5 +66,6 @@ validation, and leaves the working tree and index alone. In the main
 worktree, `but commit` passes its selected changes to the hook. GitButler's
 CLI skips commit hooks for linked-worktree changes.
 
-The hook uses the Betterleaks 2.0 CLI, so the repository's `mise.toml`
-pins a 2.0 release candidate until `latest` resolves to 2.x.
+The hook requires Betterleaks 2.x. The global mise configuration tracks
+`latest`. If you still have 1.x or a release candidate installed, run
+`mise install betterleaks@latest` to get the stable release.
