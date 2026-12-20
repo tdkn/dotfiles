@@ -1,22 +1,22 @@
-[bootstrap.macos.finder]
+[bootstrap.settings.macos.finder]
 show_pathbar = true
 show_status_bar = true
 preferred_view_style = "list"
 sort_folders_first = true
 
-[bootstrap.macos.dock]
+[bootstrap.settings.macos.dock]
 autohide = true
 mru_spaces = false
 
-[bootstrap.macos.trackpad]
+[bootstrap.settings.macos.trackpad]
 tap_to_click = true
 three_finger_drag = true
 
-[bootstrap.macos.keyboard]
+[bootstrap.settings.macos.keyboard]
 initial_key_repeat = 15
 key_repeat = 1
 
-[bootstrap.macos.defaults]
+[bootstrap.settings.macos.defaults]
 ".GlobalPreferences"."com.apple.mouse.scaling" = 2.0
 "com.apple.AppleMultitouchTrackpad".TrackpadRightClick = true
 "com.apple.dock"."appswitcher-all-displays" = true
@@ -25,11 +25,78 @@ key_repeat = 1
 "com.apple.dock".showMissionControlGestureEnabled = true
 "com.apple.dock".showhidden = true
 "com.apple.driver.AppleBluetoothMultitouch.trackpad".TrackpadRightClick = true
+"com.apple.finder".FXPreferredGroupBy = "Kind"
+"com.apple.finder".NewWindowTarget = "PfHm"
+"com.apple.HIToolbox".AppleFnUsageType = 0
 "com.apple.universalaccess".closeViewScrollWheelToggle = true
 "com.apple.universalaccess".mouseDriverCursorSize = 2.0
+"com.apple.WindowManager".EnableTiledWindowMargins = false
 NSGlobalDomain."com.apple.sound.beep.feedback" = 1
+NSGlobalDomain."com.apple.trackpad.scaling" = 2.0
 NSGlobalDomain.AppleKeyboardUIMode = 2
 NSGlobalDomain.AppleShowAllExtensions = true
+
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.controlcenter"
+key = "BatteryShowPercentage"
+host = "current"
+value = true
+
+# Save picture of screen as a file (Cmd-Shift-3), reassigned to CleanShot X
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["28", "enabled"]
+value = false
+
+# Copy picture of screen to the clipboard (Ctrl-Cmd-Shift-3), reassigned to CleanShot X
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["29", "enabled"]
+value = false
+
+# Save picture of selected area as a file (Cmd-Shift-4), reassigned to CleanShot X
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["30", "enabled"]
+value = false
+
+# Copy picture of selected area to the clipboard (Ctrl-Cmd-Shift-4), reassigned to CleanShot X
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["31", "enabled"]
+value = false
+
+# Screenshot and recording options (Cmd-Shift-5), reassigned to CleanShot X
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["184", "enabled"]
+value = false
+
+# Select the previous input source (Ctrl-Space)
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["60", "enabled"]
+value = false
+
+# Select the next input source (Ctrl-Opt-Space)
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["61", "enabled"]
+value = false
+
+# Show Finder search window (Opt-Cmd-Space)
+[[bootstrap.settings.macos.defaults_entries]]
+domain = "com.apple.symbolichotkeys"
+key = "AppleSymbolicHotKeys"
+path = ["65", "enabled"]
+value = false
 
 [bootstrap.user]
 login_shell = "/bin/zsh"
