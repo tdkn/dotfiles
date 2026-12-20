@@ -143,4 +143,7 @@
     "Starlark": ["**/rules/*.rules"],
     "HTML": ["*.svg"]
   },
+  "markdown_preview": {
+    "open_markdown_files_in_preview": true
+  }
 }
