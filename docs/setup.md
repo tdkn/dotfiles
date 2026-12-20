@@ -40,6 +40,7 @@ gh extension install tdkn/gh-q
 
 Use `gh q` for interactive selection, `gh q get OWNER/REPO` for
 direct access, and `gh q list` to find existing checkouts offline.
+Run `q` or `q get OWNER/REPO` to also change to the selected repository.
 Upgrade the extension with `gh extension upgrade q`.
 
 ## Intel Macs
