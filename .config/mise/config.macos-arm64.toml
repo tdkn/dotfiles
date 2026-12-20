@@ -11,6 +11,8 @@ HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew bundle check --no-upgrade --fil
 [bootstrap.packages]
 "mas:1569813296" = "latest" # 1Password for Safari
 "mas:6738274497" = "latest" # Raycast Companion
+"mas:6475002485" = "latest" # Reeder
+"mas:1504940162" = "latest" # RocketSim
 "mas:803453959" = "latest" # Slack
 "mas:899247664" = "latest" # TestFlight
 "mas:1607635845" = "latest" # Velja
