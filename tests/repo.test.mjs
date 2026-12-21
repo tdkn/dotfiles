@@ -84,6 +84,23 @@ test("zsh files have valid syntax", () => {
   }
 });
 
+test("install.sh has valid syntax for the bash that ships with macOS", () => {
+  const result = spawnSync("/bin/bash", ["-n", join(root, "install.sh")], { encoding: "utf8" });
+  assert.equal(result.status, 0, `install.sh: ${result.error?.message ?? result.stderr}`);
+});
+
+test("the minimum mise version is the same wherever it is stated", () => {
+  const required = Bun.TOML.parse(read(".config/mise/config.toml")).min_version.hard;
+  const stated = {
+    "install.sh": /^readonly MISE_MIN_VERSION="([^"]+)"$/m,
+    "docs/setup.md": /^Install mise (\S+) or later/m,
+  };
+  const hint = "the minimum mise version must match min_version in .config/mise/config.toml";
+  for (const [path, pattern] of Object.entries(stated)) {
+    assert.equal(pattern.exec(read(path))?.[1], required, `${path}: ${hint}`);
+  }
+});
+
 const skillsRoot = "agents/skills";
 const skills = readdirSync(join(root, skillsRoot)).filter((name) => statSync(join(root, skillsRoot, name)).isDirectory());
 

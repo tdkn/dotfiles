@@ -7,34 +7,18 @@ on Intel, and mise installs apps and fonts from casks on both architectures.
 
 ## Quick Start
 
-Clone the repository and link it as `~/.dotfiles`.
+Grant Terminal Full Disk Access under Privacy & Security in System
+Settings, because some of the macOS settings require it. Then run
+[install.sh](install.sh) in Terminal. It installs mise and the Xcode
+Command Line Tools, clones the repository, links it as `~/.dotfiles`, and
+applies the bootstrap once you confirm its plan. Rerunning it is safe.
 
 ```sh
-mkdir -p ~/ghq/github.com/tdkn
-git clone https://github.com/tdkn/dotfiles.git ~/ghq/github.com/tdkn/dotfiles
-cd ~/ghq/github.com/tdkn/dotfiles
-ln -sfn ~/ghq/github.com/tdkn/dotfiles ~/.dotfiles
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/tdkn/dotfiles/main/install.sh)"
 ```
 
-Install mise 2026.11.11 or later with the official installer.
-
-```sh
-curl -fsSL https://mise.run | sh
-export PATH="$HOME/.local/bin:$PATH"
-```
-
-Trust, review, and apply the bootstrap from the repository directory.
-`MISE_AUTO_ENV=true` is needed on the first run only.
-
-```sh
-export MISE_AUTO_ENV=true
-mise trust --all
-mise bootstrap --dry-run --force-dotfiles
-mise bootstrap --yes --force-dotfiles
-```
-
-Read [Setup](docs/setup.md) before the first bootstrap on an Intel Mac or on
-a machine that already has dotfiles.
+Read [Setup](docs/setup.md) for the manual steps, and before the first
+bootstrap on an Intel Mac or on a machine that already has dotfiles.
 
 ## Usage
 

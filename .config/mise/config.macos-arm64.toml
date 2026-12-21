@@ -5,6 +5,18 @@ HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew bundle check --no-upgrade --fil
   HOMEBREW_NO_AUTO_UPDATE=1 /opt/homebrew/bin/brew bundle install --no-upgrade --file ~/.config/homebrew/Brewfile
 """
 
+# The packages task runs /opt/homebrew/bin/brew, which a fresh Mac lacks.
+# Assigning the download lets errexit stop on a failed curl, and NONINTERACTIVE
+# skips the installer's prompts but needs cached sudo credentials.
+[bootstrap.hooks.pre-packages]
+description = "Install Homebrew"
+run = """
+[ -x /opt/homebrew/bin/brew ] && exit 0
+installer=$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)
+sudo -v
+NONINTERACTIVE=1 /bin/bash -c "$installer"
+"""
+
 # mas comes from [tools], which bootstrap installs after built-in packages, so a
 # fresh machine needs a separate `mise bootstrap packages apply --manager mas`.
 # mise never uninstalls App Store apps removed from this list.

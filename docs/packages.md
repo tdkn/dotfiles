@@ -5,6 +5,7 @@ Intel. On both architectures, mise installs casks from `[bootstrap.packages]`.
 
 ## Homebrew on Apple Silicon
 
+Bootstrap installs Homebrew when `/opt/homebrew/bin/brew` is missing.
 `homebrew/Brewfile` lists the formulae installed by the `packages` task.
 
 ```sh
