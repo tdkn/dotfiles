@@ -1,6 +1,39 @@
 # Setup
 
-The [Quick Start](../README.md#quick-start) lists the initial bootstrap commands.
+The [Quick Start](../README.md#quick-start) installer automates the manual
+setup below. It stops before changing anything when it finds a problem listed
+under [Existing installations](#existing-installations), and it skips the
+steps already done, so rerun it after fixing the problem.
+
+## Manual setup
+
+Clone the repository and link it as `~/.dotfiles`.
+
+```sh
+mkdir -p ~/ghq/github.com/tdkn
+git clone https://github.com/tdkn/dotfiles.git ~/ghq/github.com/tdkn/dotfiles
+cd ~/ghq/github.com/tdkn/dotfiles
+ln -sfn ~/ghq/github.com/tdkn/dotfiles ~/.dotfiles
+```
+
+Install mise 2026.11.16 or later with the official installer.
+
+```sh
+curl -fsSL https://mise.run | sh
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+Trust, review, and apply the bootstrap from the repository directory.
+`MISE_AUTO_ENV=true` is needed on the first run only. The first preview
+leaves out packages, because previewing casks from third-party taps needs
+Ruby 3, which mise installs only when it applies packages.
+
+```sh
+export MISE_AUTO_ENV=true
+mise trust --all
+mise bootstrap --dry-run --force-dotfiles --skip packages
+mise bootstrap --yes --force-dotfiles
+```
 
 ## mise
 
