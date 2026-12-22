@@ -7,3 +7,4 @@ dotfiles.default_mode = "symlink"
 npm.package_manager = "pnpm"
 task.logs = true
 experimental = true
+write_targets.tools = "~/.config/mise/conf.d/10-tools.toml"
