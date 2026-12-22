@@ -54,7 +54,8 @@ preflight() {
     die "$HOME/.apm is a symlink; see $DOCS/agent-skills.md#migrating-a-symlinked-apm"
 
   # TCC protects this directory, so listing it succeeds only with Full Disk Access.
-  if ! ls "$HOME/Library/Application Support/com.apple.TCC" >/dev/null 2>&1; then
+  # The per-user one under ~/Library does not exist on every macOS version.
+  if ! ls "/Library/Application Support/com.apple.TCC" >/dev/null 2>&1; then
     warn "the terminal may lack Full Disk Access, which some macOS settings need;"
     warn "grant it in System Settings, restart the terminal, and rerun"
     open "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles" || true
