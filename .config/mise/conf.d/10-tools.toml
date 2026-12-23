@@ -1,7 +1,7 @@
 [tools]
 1password-cli = "latest"
 act = "latest"
-apm = "0.42.0"
+apm = "1.0.0"
 "aqua:ast-grep/ast-grep" = "latest"
 "aqua:neovim/neovim" = "latest"
 "aqua:openai/codex" = "latest"
