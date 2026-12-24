@@ -10,6 +10,8 @@ else
   echo "but not found; skipping the GitButler skill check" >&2
 fi
 """,
+  # mdexclude relies on private macOS functions that an OS update can remove.
+  "mise run spotlight-exclude || echo 'Spotlight exclusions were not fully applied' >&2",
 ]
 
 [tasks.skills-update]

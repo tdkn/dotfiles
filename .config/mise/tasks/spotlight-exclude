@@ -1,0 +1,30 @@
+#!/usr/bin/env zsh
+#MISE description="Exclude agent, repository, and cache folders from Spotlight"
+set -euo pipefail
+
+targets=(
+  # Repositories, including node_modules and worktrees
+  ~/ghq
+
+  # Caches and tool data
+  ~/Library/{Caches,pnpm,Developer}
+  ~/.{cache,npm}
+  ~/.local/share
+
+  # Desktop apps
+  ~/Library/Application\ Support/{Claude,Codex,Cursor,Antigravity}
+
+  # AI coding agents
+  ~/.{claude,codex,cursor,gemini,grok}
+
+  # T3 Code
+  "${T3CODE_HOME:-$HOME/.t3}"
+  ~/Library/Application\ Support/{t3code,t3code-v2,t3code-dev}
+  ~/Library/Application\ Support/T3\ Code\ \(Alpha\)
+  ~/Library/Application\ Support/T3\ Code\ \(Dev\)
+)
+
+for dir in "${targets[@]}"; do
+  [[ -d "$dir" ]] || continue
+  mdexclude add "$dir"
+done
