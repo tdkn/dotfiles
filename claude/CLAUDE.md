@@ -122,6 +122,19 @@
   and remove or rewrite any that are session-specific, change-narrating,
   obvious, or not useful months later.
 
+## Local Dev Servers
+
+- When a project's `package.json` has a `portless` key and the `portless` command
+  is available, start the dev server by running `portless` with no arguments
+  in that directory, even if the project's docs say `pnpm dev` or similar.
+  It runs the `dev` script and serves it at a named `.localhost` URL.
+- Get the URL from `portless list` instead of guessing a hostname or port.
+  Each linked worktree has its own URL.
+  Reuse a server that is already running for the same checkout.
+- If `portless` is missing or fails, use the project's documented command
+  and tell the user.
+- Do not add portless instructions to a project's docs unless the user asks.
+
 ## Tools
 
 - Use `ast-grep --lang <language> -p '<pattern>'`,
